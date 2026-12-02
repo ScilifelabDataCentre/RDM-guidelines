@@ -8,6 +8,11 @@
     {"label": "SciLifeLab Data Stewardship Wizard", "url": "https://dsw.scilifelab.se/wizard"},
     {"label": "Learn more about sharing code and workflows", "url": "/topics/sharing-code-workflows/"}
     ],
+  "priorities": {
+    "Essential": "These steps are the minimum needed to share your code properly.",
+    "Recommended": "These steps make your code easier to use, understand, and build on.",
+    "Advanced": "Most useful for larger projects, or code that others will actively contribute to or maintain."
+    },
   "items": [
     {
       "id": 1,

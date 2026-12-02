@@ -704,6 +704,62 @@ input[type="checkbox"]:focus {
 /*** Open science checklists ***/
 /*******************************/
 
+/* Toolbar: progress, filters and save/load in one row */
+.checklist-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1rem 2rem;
+  padding: 0.75rem 1rem;
+  background-color: var(--aqua0_25);
+  border-radius: 0.5rem;
+}
+
+.checklist-progress {
+  flex: 1 1 12rem;
+}
+
+.checklist-progress .progress {
+  height: 0.5rem;
+  background-color: white;
+}
+
+.checklist-progress .progress-bar {
+  background-color: var(--teal1);
+  transition: width 0.2s;
+}
+
+.checklist-filters,
+.checklist-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.checklist-filters .form-check {
+  margin-bottom: 0;
+}
+
+/* Priority sections, with the priority colour as the card's left border */
+.checklist-group {
+  margin-bottom: 2rem;
+}
+
+.checklist-group-title {
+  font-size: 1.25rem;
+}
+
+.checklist-group-essential .checklist-item { border-left: 4px solid var(--grape1); }
+.checklist-group-recommended .checklist-item { border-left: 4px solid var(--grape0_75); }
+.checklist-group-advanced .checklist-item { border-left: 4px solid var(--grape0_50); }
+
+/* Checked items fade back */
+.checklist-item.is-done .card-header > div:first-child span,
+.checklist-item.is-done .badge {
+  opacity: 0.55;
+}
+
 /* Priority colours */
 
 .priority-essential {

@@ -1,19 +1,11 @@
-{{/*
-  Usage:
-    {{< checklist data="open_code_checklist" >}}                     -> local data/ file only
-    {{< checklist data="open_code_checklist"
-                  remote="https://raw.githubusercontent.com/ORG/REPO/TAG/FOLDER"
-                  json="checklist_items.json"
-                  downloads="open_code_checklist.md open_code_checklist.html" >}}
-  The remote JSON is fetched at build time. If it fails, the local data/ file is used.
-*/}}
 {{ $dataFile := .Get "data" }}
 {{ $data := index site.Data $dataFile }}
+
+<!-- fetch checklist JSON and downloadable files from the checklist repo at build time.
+     Falls back to the local data/ file if the fetch fails. -->
 {{ $remote := .Get "remote" }}
 {{ $downloads := slice }}
-
 {{ with $remote }}
-  {{/* Checklist items */}}
   {{ $jsonUrl := printf "%s/%s" . ($.Get "json" | default "checklist_items.json") }}
   {{ with try (resources.GetRemote $jsonUrl) }}
     {{ with .Err }}
@@ -24,8 +16,6 @@
       {{ warnf "checklist: %s not found, using local data" $jsonUrl }}
     {{ end }}
   {{ end }}
-
-  {{/* Downloadable files, republished on this site under /files/checklists/ */}}
   {{ range split ($.Get "downloads" | default "") " " }}
     {{ $name := . }}
     {{ if not $name }}{{ continue }}{{ end }}
@@ -40,114 +30,95 @@
   {{ end }}
 {{ end }}
 
-<!-- Automatically updated checklist progress and export -->
-<div class="row align-items-end">
-  <div class="col-lg-3"></div>
-  <div class="col-lg-3">
+<!-- same ordering as generate_checklist.py (priority, then FAIR category, then title).
+     Priority descriptions are read from "priorities" in the JSON, if present. -->
+{{ $priorityOrder := slice "Essential" "Recommended" "Advanced" }}
+{{ $fairOrder := slice "Findable" "Accessible" "Interoperable" "Reusable" "Best practice" }}
+{{ $priorityDescriptions := $data.priorities | default dict }}
+
+<!-- Automatically updated checklist progress, filtering and export -->
+<div class="checklist-toolbar">
+
+  <!-- Progress -->
+  <div class="checklist-progress">
     <p class="mb-1">
       <strong>Progress:</strong>
       <span id="checkedCount">0</span> /
       <span id="totalCount">0</span>
       items fulfilled
     </p>
-  </div>
-  <div class="col-lg text-md-end">
-    <button
-      type="button"
-      class="btn btn-outline-secondary mb-0"
-      id="exportChecklistButton"
-    >
-      Save progress
-    </button>
-    <p class="text-muted small mt-0 mb-1">
-      Downloads your checklist progress as a JSON file.
-    </p>
-    {{ with $downloads }}
-    <p class="small mb-1">
-      Download checklist:
-      {{ range $i, $d := . }}{{ if $i }} | {{ end }}<a class="link" href="{{ $d.url }}" download>{{ path.Ext $d.name | strings.TrimPrefix "." | upper }}</a>{{ end }}
-    </p>
-    {{ end }}
-  </div>
-</div>
-<div class="row">
-  <div class="col-lg-3">
-    <!-- Filtering based on project_size and priority-->
-    <div class="bg-light p-3 mb-3">
-      <!--Project size-->
-      <h5>Project size</h5>
-
-      <div class="form-check">
-        <input
-          class="form-check-input"
-          type="checkbox"
-          id="project-size-big"
-          name="project-size"
-          value="big"
-        >
-        <label class="form-check-label" for="project-size-big">
-          Big project
-        </label>
-      </div>
-
-      <div class="form-check">
-        <input
-          class="form-check-input"
-          type="checkbox"
-          id="project-size-small"
-          name="project-size"
-          value="small"
-        >
-        <label class="form-check-label" for="project-size-small">
-          Small project
-        </label>
-      </div>
-      <br>
-      <!--Priority-->
-      <h5>Priority level</h5>
-
-      <div class="form-check">
-        <input
-          class="form-check-input"
-          type="checkbox"
-          id="priority-essential"
-          name="priority"
-          value="essential"
-        >
-        <label class="form-check-label" for="priority-essential">
-          Essential
-        </label>
-      </div>
-            <div class="form-check">
-        <input
-          class="form-check-input"
-          type="checkbox"
-          id="priority-recommended"
-          name="priority"
-          value="recommended"
-        >
-        <label class="form-check-label" for="priority-recommended">
-          Recommended
-        </label>
-      </div>
-      <div class="form-check">
-        <input
-          class="form-check-input"
-          type="checkbox"
-          id="priority-advanced"
-          name="priority"
-          value="advanced"
-        >
-        <label class="form-check-label" for="priority-advanced">
-          Advanced
-        </label>
-      </div>
+    <!-- progress bar -->
+    <div class="progress" aria-hidden="true">
+      <div class="progress-bar" id="progressBar" style="width: 0%"></div>
     </div>
   </div>
+
+  <!-- Filtering based on priority (project size removed) -->
+  <div class="checklist-filters">
+    <strong>Priority level</strong>
+
+    <div class="form-check form-check-inline">
+      <input class="form-check-input" type="checkbox" id="priority-essential" name="priority" value="essential">
+      <label class="form-check-label" for="priority-essential">Essential</label>
+    </div>
+    <div class="form-check form-check-inline">
+      <input class="form-check-input" type="checkbox" id="priority-recommended" name="priority" value="recommended">
+      <label class="form-check-label" for="priority-recommended">Recommended</label>
+    </div>
+    <div class="form-check form-check-inline">
+      <input class="form-check-input" type="checkbox" id="priority-advanced" name="priority" value="advanced">
+      <label class="form-check-label" for="priority-advanced">Advanced</label>
+    </div>
+
+    <!-- hide items that are already checked -->
+    <div class="form-check form-switch">
+      <input class="form-check-input" type="checkbox" id="hideCompleted">
+      <label class="form-check-label" for="hideCompleted">Hide completed</label>
+    </div>
+  </div>
+
+  <!-- Export and import -->
+  <div class="checklist-actions">
+    <button type="button" class="btn btn-outline-secondary" id="exportChecklistButton">
+      Export
+    </button>
+    <!-- load a previously saved JSON file -->
+    <button type="button" class="btn btn-outline-secondary" id="importChecklistButton">
+      Import
+    </button>
+    <input type="file" id="importChecklistFile" accept="application/json" hidden>
+  </div>
+</div>
+
+<p class="text-muted small mt-2 mb-4">
+  Export downloads your checklist progress as a JSON file. Import restores it from a saved JSON.
+  {{ with $downloads }}
+    <br>Download checklist:
+    {{ range $i, $d := . }}{{ if $i }} | {{ end }}<a class="link-teal" href="{{ $d.url }}" download>{{ path.Ext $d.name | strings.TrimPrefix "." | upper }}</a>{{ end }}
+  {{ end }}
+</p>
+
+<div class="row">
   <!-- Container for all checklist cards -->
-  <div class="col-lg">
+  <div class="col-12">
     <div id="checklistContainer">
-      {{ range $index, $item := $data.items }}
+      <!-- one section per priority level, as in the .md version -->
+      {{ range $level := $priorityOrder }}
+      {{ $inLevel := where $data.items "priority" $level }}
+      {{ with $inLevel }}
+      {{ $sorted := slice }}
+      {{ range $fair := $fairOrder }}
+        {{ $sorted = $sorted | append (sort (where $inLevel "fair_category" $fair) "title") }}
+      {{ end }}
+      {{ $sorted = $sorted | append (sort (where $inLevel "fair_category" "not in" $fairOrder) "title") }}
+
+      <section class="checklist-group checklist-group-{{ $level | urlize }}">
+        <h3 class="checklist-group-title">
+          {{ $level }} <span class="small text-muted fw-normal">({{ len $inLevel }} items)</span>
+        </h3>
+        {{ with index $priorityDescriptions $level }}<p class="fst-italic">{{ . }}</p>{{ end }}
+
+      {{ range $item := $sorted }}
 
       <!-- Card is sortable on project_size and priority-->
       <div
@@ -158,9 +129,9 @@
           <!-- Clicking anywhere in the header (except for checkbox) opens or closes the collapsible content -->
           <div
             class="card-header checklist-header d-flex justify-content-between align-items-center"
-            data-collapse-target="#collapseItem{{ $index }}"
+            data-collapse-target="#collapseItem{{ $item.id }}"
             aria-expanded="false"
-            aria-controls="collapseItem{{ $index }}"
+            aria-controls="collapseItem{{ $item.id }}"
             style="cursor: pointer;"
           >
 
@@ -188,13 +159,6 @@
                   </span>
                 {{ end }}
 
-                <!-- Defining priority levels in Scilfelab colours-->
-                {{ with $item.priority }}
-                  <span class="badge priority-{{ . | urlize }}">
-                    {{ . }}
-                  </span>
-                {{ end }}
-
                 <i class="bi bi-chevron-double-down collapse-arrow"></i>
 
             </div>
@@ -202,19 +166,19 @@
             </div>
 
           <!-- hidden collapsible content-->
-          <div class="collapse" id="collapseItem{{ $index }}">
+          <div class="collapse" id="collapseItem{{ $item.id }}">
             <div class="card-body">
 
               {{ $item.description | markdownify }}
 
               <br><br>
 
-              <b>Explanation:</b>
+              <b>Why it matters:</b>
               {{ $item.explanation | markdownify }}
 
               <br><br>
 
-              <b>Action:</b>
+              <b>What to do:</b>
               {{ $item.action | markdownify }}
 
             </div>
@@ -222,6 +186,9 @@
 
         </div>
 
+      {{ end }}
+      </section>
+      {{ end }}
       {{ end }}
 
     </div>
@@ -248,10 +215,22 @@
 
     document.getElementById('checkedCount').textContent = checked;
     document.getElementById('totalCount').textContent = total;
+
+    // progress bar and faded look for checked items
+    document.getElementById('progressBar').style.width =
+      (total ? 100 * checked / total : 0) + '%';
+    document.querySelectorAll('.checklist-item').forEach(item => {
+      item.classList.toggle(
+        'is-done', item.querySelector('.checklist-checkbox').checked
+      );
+    });
   }
   // Update the counter when a checkbox is clicked
   document.querySelectorAll('.checklist-checkbox').forEach(checkbox => {
-    checkbox.addEventListener('change', updateChecklistCounter);
+    checkbox.addEventListener('change', () => {
+      updateChecklistCounter();
+      filterChecklistItems();
+    });
   });
 
   // Initialise counter
@@ -306,42 +285,39 @@
   });
 
   // ===================== FILTERING =====================
-  // Filter items based on project size and priority
+  // Filter items based on priority and (optionally) hide checked items
   function filterChecklistItems() {
-
-    // Get the selected project sizes
-    const selectedSizes = Array.from(
-      document.querySelectorAll('input[name="project-size"]:checked')
-    ).map(input => input.value);
 
     // Get the selected priorities
     const selectedPriorities = Array.from(
       document.querySelectorAll('input[name="priority"]:checked')
     ).map(input => input.value);
 
-    document.querySelectorAll('.checklist-item').forEach(item => {
-      // Get project size and priority of the item
-      const itemSizes = (item.dataset.projectSize || '').split(' ');
-      const itemPriority = item.dataset.priority || '';
+    const hideCompleted = document.getElementById('hideCompleted').checked;
 
-      // Match at least one selected size. If no match then all
-      const matchesSize =
-        selectedSizes.length === 0 ||
-        selectedSizes.some(size => itemSizes.includes(size));
+    document.querySelectorAll('.checklist-item').forEach(item => {
+      const itemPriority = item.dataset.priority || '';
+      const isChecked = item.querySelector('.checklist-checkbox').checked;
 
       // Match at least one selected priority. If no match then all
       const matchesPriority =
         selectedPriorities.length === 0 ||
         selectedPriorities.includes(itemPriority);
 
-      // Item must match both filter categories
       item.style.display =
-        matchesSize && matchesPriority ? '' : 'none';
+        matchesPriority && !(hideCompleted && isChecked) ? '' : 'none';
+    });
+
+    // hide a priority section when none of its items are shown
+    document.querySelectorAll('.checklist-group').forEach(group => {
+      const anyVisible = Array.from(group.querySelectorAll('.checklist-item'))
+        .some(item => item.style.display !== 'none');
+      group.style.display = anyVisible ? '' : 'none';
     });
   }
 
   document
-    .querySelectorAll('input[name="project-size"], input[name="priority"]')
+    .querySelectorAll('input[name="priority"], #hideCompleted')
     .forEach(checkbox => {
       checkbox.addEventListener('change', filterChecklistItems);
     });
@@ -406,6 +382,37 @@
 
       // Rm temporary object url
       URL.revokeObjectURL(url);
+  });
+
+  // ===================== IMPORT FILE =====================
+  // Load a file made with "Save progress" and tick the same items again
+  const importFile = document.getElementById('importChecklistFile');
+
+  document
+    .getElementById('importChecklistButton')
+    .addEventListener('click', () => importFile.click());
+
+  importFile.addEventListener('change', async () => {
+    const file = importFile.files[0];
+    if (!file) return;
+
+    try {
+      const saved = JSON.parse(await file.text());
+      const checkedIds = saved.items
+        .filter(item => item.checked)
+        .map(item => Number(item.id));
+
+      document.querySelectorAll('.checklist-checkbox').forEach(checkbox => {
+        checkbox.checked = checkedIds.includes(Number(checkbox.dataset.itemId));
+      });
+      updateChecklistCounter();
+      filterChecklistItems();
+    } catch (error) {
+      console.warn('Could not read checklist file', error);
+    }
+
+    // Allow loading the same file again
+    importFile.value = '';
   });
 
 </script>

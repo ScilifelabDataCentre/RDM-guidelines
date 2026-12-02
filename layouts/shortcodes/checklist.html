@@ -42,7 +42,7 @@
   {{ . | markdownify }}
   {{ with $data.links }}
   <div class="mt-1">
-    {{ range $i, $link := . }}{{ if $i }} {{ end }}<a class="link-teal" href="{{ $link.url }}"><b>{{ $link.label }}</b> <i class="bi bi-arrow-right-short"></i></a>{{ end }}
+    {{ range $i, $link := . }}{{ if $i }}<br>{{ end }}<a class="link-teal" href="{{ $link.url }}"><b>{{ $link.label }}</b> <i class="bi bi-arrow-right-short"></i></a>{{ end }}
   </div>
   {{ end }}
 </div>
@@ -81,11 +81,11 @@
         <strong>Priority level</strong>
         <div class="checklist-priority-buttons" role="group" aria-label="Filter on priority level">
           <input class="btn-check" type="checkbox" id="priority-essential" name="priority" value="essential" autocomplete="off">
-          <label class="btn btn-outline-secondary btn-sm" for="priority-essential">Essential</label>
+          <label class="btn btn-light btn-sm" for="priority-essential">Essential</label>
           <input class="btn-check" type="checkbox" id="priority-recommended" name="priority" value="recommended" autocomplete="off">
-          <label class="btn btn-outline-secondary btn-sm" for="priority-recommended">Recommended</label>
+          <label class="btn btn-light btn-sm" for="priority-recommended">Recommended</label>
           <input class="btn-check" type="checkbox" id="priority-advanced" name="priority" value="advanced" autocomplete="off">
-          <label class="btn btn-outline-secondary btn-sm" for="priority-advanced">Advanced</label>
+          <label class="btn btn-light btn-sm" for="priority-advanced">Advanced</label>
         </div>
       </div>
 
@@ -93,11 +93,11 @@
       <div class="checklist-section">
         <strong>Save progress</strong>
         <div class="checklist-buttons">
-          <button type="button" class="btn btn-outline-secondary btn-sm" id="exportChecklistButton">
+          <button type="button" class="btn btn-light btn-sm" id="exportChecklistButton">
             Export
           </button>
           <!-- load a previously saved JSON file -->
-          <button type="button" class="btn btn-outline-secondary btn-sm" id="importChecklistButton">
+          <button type="button" class="btn btn-light btn-sm" id="importChecklistButton">
             Import
           </button>
           <input type="file" id="importChecklistFile" accept="application/json" hidden>
@@ -111,12 +111,13 @@
         {{ with $downloads }}
         <div class="checklist-buttons">
           {{ range . }}
-          <a class="btn btn-outline-secondary btn-sm" href="{{ .url }}" download>{{ path.Ext .name | strings.TrimPrefix "." | upper }}</a>
+          <a class="btn btn-light btn-sm" href="{{ .url }}" download>{{ path.Ext .name | strings.TrimPrefix "." | upper }}</a>
           {{ end }}
         </div>
         {{ end }}
         <p class="text-muted small mb-0">
-          Version {{ $data.version }}, Licence: {{ $data.licence | default "CC BY 4.0" }}<br>
+          Version: {{ $data.version }} <br>
+          Licence: {{ $data.licence | default "CC BY 4.0" }}<br>
           DOI: <a class="link-teal" href="{{ $data.doi }}">{{ strings.TrimPrefix "https://doi.org/" $data.doi }}</a>
         </p>
       </div>
@@ -358,6 +359,7 @@
   // Checklist title and version from the JSON file for use in the exported file
   const checklistDOI = "{{ $data.doi }}";
   const checklistTitle = "{{ $data.title }}";
+  const checklistVersion = "{{ $data.version }}";
   const fileTitle = checklistTitle.toLowerCase().replace(/\s+/g, "_");
 
   document
@@ -380,6 +382,7 @@
         // General information about the checklist
         checklist: checklistTitle,
         doi: checklistDOI,
+        version: checklistVersion,
         checked: checklistItems.filter(item => item.checked).length,
         total: checklistItems.length,
 
@@ -418,6 +421,20 @@
 
     try {
       const saved = JSON.parse(await file.text());
+      // Warn if the file was saved from another version of the checklist,
+      // since items may have been renumbered or changed since then
+      if (saved.version !== checklistVersion) {
+        const savedVersion = saved.version || 'an unknown version';
+        const loadAnyway = confirm(
+          'This file was saved from ' + savedVersion +
+          ' of the checklist, but this page shows ' + checklistVersion +
+          '. Some items may have changed. Load anyway?'
+        );
+        if (!loadAnyway) {
+          importFile.value = '';
+          return;
+        }
+      }
       const checkedIds = saved.items
         .filter(item => item.checked)
         .map(item => Number(item.id));

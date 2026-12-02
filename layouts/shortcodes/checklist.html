@@ -36,71 +36,95 @@
 {{ $fairOrder := slice "Findable" "Accessible" "Interoperable" "Reusable" "Best practice" }}
 {{ $priorityDescriptions := $data.priorities | default dict }}
 
-<!-- Automatically updated checklist progress, filtering and export -->
-<div class="checklist-toolbar">
-
-  <!-- Progress -->
-  <div class="checklist-progress">
-    <p class="mb-1">
-      <strong>Progress:</strong>
-      <span id="checkedCount">0</span> /
-      <span id="totalCount">0</span>
-      items fulfilled
-    </p>
-    <!-- progress bar -->
-    <div class="progress" aria-hidden="true">
-      <div class="progress-bar" id="progressBar" style="width: 0%"></div>
-    </div>
+<!-- Note for larger projects, from "disclaimer" and "links" in the JSON (same source as the .md) -->
+{{ with $data.disclaimer }}
+<div class="checklist-callout small mb-4">
+  {{ . | markdownify }}
+  {{ with $data.links }}
+  <div class="mt-1">
+    {{ range $i, $link := . }}{{ if $i }} {{ end }}<a class="link-teal" href="{{ $link.url }}"><b>{{ $link.label }}</b> <i class="bi bi-arrow-right-short"></i></a>{{ end }}
   </div>
-
-  <!-- Filtering based on priority (project size removed) -->
-  <div class="checklist-filters">
-    <strong>Priority level</strong>
-
-    <div class="form-check form-check-inline">
-      <input class="form-check-input" type="checkbox" id="priority-essential" name="priority" value="essential">
-      <label class="form-check-label" for="priority-essential">Essential</label>
-    </div>
-    <div class="form-check form-check-inline">
-      <input class="form-check-input" type="checkbox" id="priority-recommended" name="priority" value="recommended">
-      <label class="form-check-label" for="priority-recommended">Recommended</label>
-    </div>
-    <div class="form-check form-check-inline">
-      <input class="form-check-input" type="checkbox" id="priority-advanced" name="priority" value="advanced">
-      <label class="form-check-label" for="priority-advanced">Advanced</label>
-    </div>
-
-    <!-- hide items that are already checked -->
-    <div class="form-check form-switch">
-      <input class="form-check-input" type="checkbox" id="hideCompleted">
-      <label class="form-check-label" for="hideCompleted">Hide completed</label>
-    </div>
-  </div>
-
-  <!-- Export and import -->
-  <div class="checklist-actions">
-    <button type="button" class="btn btn-outline-secondary" id="exportChecklistButton">
-      Export
-    </button>
-    <!-- load a previously saved JSON file -->
-    <button type="button" class="btn btn-outline-secondary" id="importChecklistButton">
-      Import
-    </button>
-    <input type="file" id="importChecklistFile" accept="application/json" hidden>
-  </div>
-</div>
-
-<p class="text-muted small mt-2 mb-4">
-  Export downloads your checklist progress as a JSON file. Import restores it from a saved JSON.
-  {{ with $downloads }}
-    <br>Download checklist:
-    {{ range $i, $d := . }}{{ if $i }} | {{ end }}<a class="link-teal" href="{{ $d.url }}" download>{{ path.Ext $d.name | strings.TrimPrefix "." | upper }}</a>{{ end }}
   {{ end }}
-</p>
+</div>
+{{ end }}
 
 <div class="row">
+  <!-- Side column: progress, filtering, export/import and downloads. Sticks while scrolling on large screens -->
+  <div class="col-lg-3 mb-4">
+    <div class="checklist-toolbar sticky-top3">
+
+      <!-- Progress -->
+      <div class="checklist-progress">
+        <p class="mb-1">
+          <strong>Progress:</strong>
+          <span id="checkedCount">0</span> /
+          <span id="totalCount">0</span>
+          items fulfilled
+        </p>
+        <!-- progress bar -->
+        <div class="progress" aria-hidden="true">
+          <div class="progress-bar" id="progressBar" style="width: 0%"></div>
+        </div>
+
+        <!-- hide items that are already checked, and untick everything -->
+        <div class="d-flex justify-content-between align-items-center mt-2">
+          <div class="form-check form-switch mb-0">
+            <input class="form-check-input" type="checkbox" id="hideCompleted">
+            <label class="form-check-label small" for="hideCompleted">Hide completed</label>
+          </div>
+          <button type="button" class="btn btn-link btn-sm p-0 text-muted" id="resetChecklistButton">Reset</button>
+        </div>
+      </div>
+
+      <!-- Filtering based on priority. Toggle buttons are checkboxes with name="priority" -->
+      <div class="checklist-section">
+        <strong>Priority level</strong>
+        <div class="checklist-priority-buttons" role="group" aria-label="Filter on priority level">
+          <input class="btn-check" type="checkbox" id="priority-essential" name="priority" value="essential" autocomplete="off">
+          <label class="btn btn-outline-secondary btn-sm" for="priority-essential">Essential</label>
+          <input class="btn-check" type="checkbox" id="priority-recommended" name="priority" value="recommended" autocomplete="off">
+          <label class="btn btn-outline-secondary btn-sm" for="priority-recommended">Recommended</label>
+          <input class="btn-check" type="checkbox" id="priority-advanced" name="priority" value="advanced" autocomplete="off">
+          <label class="btn btn-outline-secondary btn-sm" for="priority-advanced">Advanced</label>
+        </div>
+      </div>
+
+      <!-- Export and import of progress -->
+      <div class="checklist-section">
+        <strong>Save progress</strong>
+        <div class="checklist-buttons">
+          <button type="button" class="btn btn-outline-secondary btn-sm" id="exportChecklistButton">
+            Export
+          </button>
+          <!-- load a previously saved JSON file -->
+          <button type="button" class="btn btn-outline-secondary btn-sm" id="importChecklistButton">
+            Import
+          </button>
+          <input type="file" id="importChecklistFile" accept="application/json" hidden>
+        </div>
+        <p class="text-muted small mb-0">Saved as a JSON file on your computer. Import it to continue later.</p>
+      </div>
+
+      <!-- Checklist downloads, version, licence and DOI -->
+      <div class="checklist-section">
+        <strong>Download checklist</strong>
+        {{ with $downloads }}
+        <div class="checklist-buttons">
+          {{ range . }}
+          <a class="btn btn-outline-secondary btn-sm" href="{{ .url }}" download>{{ path.Ext .name | strings.TrimPrefix "." | upper }}</a>
+          {{ end }}
+        </div>
+        {{ end }}
+        <p class="text-muted small mb-0">
+          Version {{ $data.version }}, Licence: {{ $data.licence | default "CC BY 4.0" }}<br>
+          DOI: <a class="link-teal" href="{{ $data.doi }}">{{ strings.TrimPrefix "https://doi.org/" $data.doi }}</a>
+        </p>
+      </div>
+    </div>
+  </div>
+
   <!-- Container for all checklist cards -->
-  <div class="col-12">
+  <div class="col-lg-9">
     <div id="checklistContainer">
       <!-- one section per priority level, as in the .md version -->
       {{ range $level := $priorityOrder }}
@@ -196,10 +220,6 @@
 </div>
 
 
-<div class="text-end">
-  If you want to cite this checklist, please refer to the
-  <a class="link" href="{{ $data.doi }}">Figshare record</a>.
-</div>
 
 <!-- ===================== JAVASCRIPT ===================== -->
 <script>
@@ -413,6 +433,20 @@
 
     // Allow loading the same file again
     importFile.value = '';
+  });
+
+  // ===================== RESET =====================
+  // Untick all items (asks first, since progress is not saved anywhere)
+  document
+    .getElementById('resetChecklistButton')
+    .addEventListener('click', () => {
+      if (!confirm('Untick all items?')) return;
+
+      document.querySelectorAll('.checklist-checkbox').forEach(checkbox => {
+        checkbox.checked = false;
+      });
+      updateChecklistCounter();
+      filterChecklistItems();
   });
 
 </script>

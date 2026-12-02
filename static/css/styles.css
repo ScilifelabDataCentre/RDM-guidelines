@@ -704,19 +704,14 @@ input[type="checkbox"]:focus {
 /*** Open science checklists ***/
 /*******************************/
 
-/* Toolbar: progress, filters and save/load in one row */
+/* Side column: progress, filters and export/import stacked */
 .checklist-toolbar {
   display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 1rem 2rem;
-  padding: 0.75rem 1rem;
+  flex-direction: column;
+  gap: 1.25rem;
+  padding: 1rem;
   background-color: var(--aqua0_25);
   border-radius: 0.5rem;
-}
-
-.checklist-progress {
-  flex: 1 1 12rem;
 }
 
 .checklist-progress .progress {
@@ -729,15 +724,59 @@ input[type="checkbox"]:focus {
   transition: width 0.2s;
 }
 
-.checklist-filters,
-.checklist-actions {
+/* Each block in the side column: bold title, then content */
+.checklist-section {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+
+/* Priority toggle buttons next to each other, wrapping if the column is narrow */
+.checklist-priority-buttons {
   display: flex;
   flex-wrap: wrap;
-  align-items: center;
+  gap: 0.2rem;
+}
+
+.checklist-priority-buttons .btn {
+  font-size: 0.8rem;
+  padding: 0.2rem 0.35rem;
+  flex: 1 1 auto;
+  background-color: white;
+  color: var(--dark_grey);
+}
+
+.checklist-priority-buttons .btn-check:checked + .btn {
+  background-color: var(--teal1);
+  border-color: var(--teal1);
+  color: white;
+}
+
+/* Export/Import and MD/HTML buttons side by side, same size */
+.checklist-buttons {
+  display: flex;
   gap: 0.5rem;
 }
 
-.checklist-filters .form-check {
+.checklist-buttons .btn {
+  flex: 1;
+  margin-bottom: 0; /* overrides the global button margin */
+  background-color: white;
+}
+
+/* Reset sits on the same line as Hide completed */
+#resetChecklistButton {
+  margin-bottom: 0;
+}
+
+/* Note for larger projects, above the checklist */
+.checklist-callout {
+  border-left: 4px solid var(--teal0_50);
+  background-color: #f8f9fa;
+  padding: 0.75rem 1rem;
+}
+
+.checklist-callout p {
   margin-bottom: 0;
 }
 
@@ -748,6 +787,11 @@ input[type="checkbox"]:focus {
 
 .checklist-group-title {
   font-size: 1.25rem;
+}
+
+/* Line up the first heading with the top of the side column */
+.checklist-group:first-child .checklist-group-title {
+  margin-top: 0;
 }
 
 .checklist-group-essential .checklist-item { border-left: 4px solid var(--grape1); }

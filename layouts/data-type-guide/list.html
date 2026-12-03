@@ -20,7 +20,7 @@
 </div>
 
 {{/* Load the data from data/data-resources.json */}}
-{{ $data := index .Site.Data "data-resources" }}
+{{ $data := index .hugo.Data "data-resources" }}
 {{ with $data }}
 {{/* Capture all items globally for easy lookup inside loops */}}
 {{ $allItems := .items }}

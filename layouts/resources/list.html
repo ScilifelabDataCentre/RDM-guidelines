@@ -5,8 +5,8 @@
 {{ .Content}}
 
 {{/* Compile list of the resources in Hugo */}}
-{{ $phase := $.Site.Data.resources.phases }}
-{{ $topic := where .Site.RegularPages "Section" "topics" }}
+{{ $phase := $.hugo.Data.resources.phases }}
+{{ $topic := where .hugo.RegularPages "Section" "topics" }}
 {{ $topic_titles := slice}}
 {{ range $topic }}
    {{ $topic_titles = $topic_titles | append .Title }}
@@ -24,7 +24,7 @@
 
 
 <!-- Collect and sort all resources on title -->
-{{ range sort $.Site.Data.resources.items ".title" "asc" }}
+{{ range sort $.hugo.Data.resources.items ".title" "asc" }}
   {{ if in .category "training"}}
     {{ $t_rlist = $t_rlist | append . }}
     {{ $t_type = $t_type | append .type }}
@@ -198,7 +198,7 @@
 <!-- Validate the resources.json file, check that all mandatory fields have values
   and that fields with 'controlled vocabulary' has valid values.  For arrays, check that
   first element is not empty. -->
-{{ range $itemIndex, $item := $.Site.Data.resources.items }}
+{{ range $itemIndex, $item := $.hugo.Data.resources.items }}
   {{ if not (.title) }}
     {{ errorf "Resource %d (%s) is missing a title" $itemIndex .short_title }}
   {{ end }}
@@ -235,12 +235,12 @@
 
   <!-- Validate fields with 'controlled vocabularies' -->
   {{ range .category}}
-    {{ if not (in $.Site.Data.resources.categories .) }} 
+    {{ if not (in $.hugo.Data.resources.categories .) }} 
       {{ errorf "Resource %d (%s) has a category typo: %s" $itemIndex $item.title . }}
     {{ end }}
   {{ end }}
   {{ range .type }}
-    {{ if not (in $.Site.Data.resources.types .) }} 
+    {{ if not (in $.hugo.Data.resources.types .) }} 
       {{ errorf "Resource %d (%s) has a type typo: %s" $itemIndex $item.title . }}
     {{ end }}
   {{ end }}

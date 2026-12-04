@@ -30,15 +30,15 @@ SciLifeLab Brand colors
 
 :root {
   --grape1: #491F53; /* used */
-  --grape0_75: #77577E; /* unused */
-  --grape0_50: #A48FA9; /* unused */
+  --grape0_75: #77577E; /* used */
+  --grape0_50: #A48FA9; /* used */
   --grape0_25: #D2C7D4; /* used */
   --lime1: #A7C947; /* likely unused */
   --lime0_75: #BDD775; /* unused */
   --lime0_50: #D3E4A3; /*unused */
   --lime0_25: #E9F2D1; /* used */
   --teal1: #045C64; /* used */
-  --teal0_75: #43858B; /* unused */
+  --teal0_75: #43858B; /* used */
   --teal0_50: #82AEB2; /* unused */
   --teal0_25: #C0D6D8; /* used */
   --aqua1: #4C979F; /* used */
@@ -548,6 +548,9 @@ html {
 .training {
   background-color: var(--grape0_25);
 }
+.checklists {
+  background-color: var(--teal0_25);
+}
 
 /* Contributors cards */
 .card-img-top {
@@ -694,6 +697,155 @@ input[type="checkbox"]:focus {
   border-color: var(--teal1);
   outline: 0; /* Removes the browser's default black outline */
   box-shadow: 0 0 0 0.2rem var(--aqua0_50); /* Your custom aqua halo */
+}
+
+/*-----------------------------------------------------------------------------------*/
+/*******************************/
+/*** Open science checklists ***/
+/*******************************/
+
+/* Side column: progress, filters and export/import stacked */
+.checklist-toolbar {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+  padding: 1rem;
+  background-color: var(--aqua0_25);
+  border-radius: 0.5rem;
+}
+
+.checklist-progress .progress {
+  height: 0.5rem;
+  background-color: white;
+}
+
+.checklist-progress .progress-bar {
+  background-color: var(--teal1);
+  transition: width 0.2s;
+}
+
+/* Each block in the side column: bold title, then content */
+.checklist-section {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+
+/* Side column buttons: Bootstrap btn-light with teal bold text, like the topic buttons */
+.checklist-toolbar .btn-light {
+  color: var(--teal1);
+  font-weight: bold;
+  margin-bottom: 0; /* overrides the global button margin */
+}
+
+/* Selected priority filter */
+.checklist-toolbar .btn-check:checked + .btn-light {
+  background-color: var(--teal1);
+  color: white;
+}
+
+/* Buttons side by side, sharing the width */
+.checklist-priority-buttons,
+.checklist-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem;
+}
+
+.checklist-priority-buttons .btn,
+.checklist-buttons .btn {
+  flex: 1 1 auto;
+}
+
+/* Smaller text so all three priority buttons fit on one line */
+.checklist-priority-buttons .btn {
+  font-size: 0.8rem;
+  padding-left: 0.3rem;
+  padding-right: 0.3rem;
+}
+
+/* Reset sits on the same line as Hide completed */
+#resetChecklistButton {
+  margin-bottom: 0;
+}
+
+/* Note for larger projects, above the checklist */
+.checklist-callout {
+  border-left: 4px solid var(--teal0_50);
+  background-color: #f8f9fa;
+  padding: 0.75rem 1rem;
+}
+
+.checklist-callout p {
+  margin-bottom: 0;
+}
+
+/* Priority sections, with the priority colour as the card's left border */
+.checklist-group {
+  margin-bottom: 2rem;
+}
+
+.checklist-group-title {
+  font-size: 1.25rem;
+}
+
+/* Line up the first heading with the top of the side column */
+.checklist-group:first-child .checklist-group-title {
+  margin-top: 0;
+}
+
+.checklist-group-essential .checklist-item { border-left: 4px solid var(--grape1); }
+.checklist-group-recommended .checklist-item { border-left: 4px solid var(--grape0_75); }
+.checklist-group-advanced .checklist-item { border-left: 4px solid var(--grape0_50); }
+
+/* Checked items fade back */
+.checklist-item.is-done .card-header > div:first-child span,
+.checklist-item.is-done .badge {
+  opacity: 0.55;
+}
+
+/* Priority colours */
+
+.priority-essential {
+  background-color: var(--grape1);
+  color: white;
+}
+
+.priority-recommended {
+  background-color: var(--grape0_75);
+  color: white;
+}
+
+.priority-advanced {
+  background-color: var(--grape0_50);
+  color: white;
+}
+
+/* FAIR tag colours */
+
+.fair-findable {
+  background-color: var(--teal1);
+  color: white;
+}
+
+.fair-accessible {
+  background-color: var(--teal0_75);
+  color: white;
+}
+
+.fair-interoperable {
+  background-color: var(--aqua1);
+  color: white;
+}
+
+.fair-reusable {
+  background-color: var(--aqua0_75);
+  color: white;
+}
+
+.fair-best-practice {
+  background-color: var(--light_grey);
+  color: var(--dark_grey);
 }
 
 /*-----------------------------------------------------------------------------------*/

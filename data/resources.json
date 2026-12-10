@@ -1387,6 +1387,72 @@
             "url": "https://www.imy.se/verksamhet/vagledning-och-stod/imy-play/",
             "description": "Swedish Authority for Privacy Protection (IMY) provides knowledge videos presenting a brief overview of the most important parts of the GDPR. The videos are primarily aimed at those who are new to the role of data protection officer and who need basic knowledge of GDPR in their role.\n \nThere are 11 videos in total: \n1. [GDPR:s syfte och tillämpningsområde](https://www.imy.se/verksamhet/utbildning-och-stod/imy-play/kunskapsfilmer-om-gdpr/1/) \n2. [Grundläggande begrepp i GDPR](https://www.imy.se/verksamhet/utbildning-och-stod/imy-play/kunskapsfilmer-om-gdpr/2/) \n3. [De grundläggande principerna i GDPR](https://www.imy.se/verksamhet/utbildning-och-stod/imy-play/kunskapsfilmer-om-gdpr/3/) \n4. [Den registrerades rättigheter enligt GDPR](https://www.imy.se/verksamhet/utbildning-och-stod/imy-play/kunskapsfilmer-om-gdpr/4/) \n5. [Rättsliga grunder i GDPR](https://www.imy.se/verksamhet/utbildning-och-stod/imy-play/kunskapsfilmer-om-gdpr/5/) \n6. [Känsliga och andra särskilt skyddsvärda personuppgifter i GDPR](https://www.imy.se/verksamhet/utbildning-och-stod/imy-play/kunskapsfilmer-om-gdpr/6/) \n7. [Personuppgiftsansvarig och personuppgiftsbiträde enligt GDPR](https://www.imy.se/verksamhet/utbildning-och-stod/imy-play/kunskapsfilmer-om-gdpr/7/) \n8. [Tredjelandsöverföring enligt GDPR](https://www.imy.se/verksamhet/utbildning-och-stod/imy-play/kunskapsfilmer-om-gdpr/8/) \n9. [Säkerhet i samband med behandling av personuppgifter](https://www.imy.se/verksamhet/utbildning-och-stod/imy-play/kunskapsfilmer-om-gdpr/9/) \n10. [Personuppgiftsincidenter](https://www.imy.se/verksamhet/utbildning-och-stod/imy-play/kunskapsfilmer-om-gdpr/10/) \n11. [GDPR:s krav på konsekvensbedömning](https://www.imy.se/verksamhet/utbildning-och-stod/imy-play/kunskapsfilmer-om-gdpr/11/)",
             "provider":  ["Swedish Authority for Privacy Protection (IMY)"]
-        }
+        },
+        {
+            "title": "RDMkit on Compliance Monitoring",
+            "short_title": "RDMkit: Compliance Monitoring",
+            "category": ["guidance"],
+            "type": ["Web page"],
+            "search_tags": ["RDMkit","compliance","monitoring","RDMkit on Compliance Monitoring","Access and Benefit-Sharing", "Nagoya Protocol","Access and Benefit-Sharing"],
+            "phase": [],
+            "topic": ["Nagoya Protocol and ABS regulation"],
+            "level": ["Basic"],
+            "url": "https://rdmkit.elixir-europe.org/compliance_monitoring#how-can-you-ethically-access-genetic-resources-of-another-country",
+            "description": "Best practice guidance regarding how to ethically access genetic resources of another country, and how to comply with the Nagoya Protocol and ABS regulation.",
+            "provider":  ["RDMkit"],
+            "licence": "CC BY 4.0"
+        },
+        {
+            "title": "Naturvårdsverket: Genetic Resources, Nagoya Protocol",
+            "short_title": "Naturvårdsverket",
+            "category": ["guidance"],
+            "type": ["Web page"],
+            "search_tags": ["Naturvårdsverket: Genetic Resources, Nagoya Protocol","Swedish Environmental Protection Agency","genetic resources","Nagoya Protocol","ABS","Access and Benefit-Sharing"],
+            "phase": [],
+            "topic": ["Nagoya Protocol and ABS regulation"],
+            "level": ["Basic"],
+            "url": "https://www.naturvardsverket.se/en/guidance/species-protection/utilizing-genetic-resources/",
+            "description": "Guidance from the Swedish Environmental Protection Agency (Naturvårdsverket) on how to ethically access genetic resources of another country, and how to comply with the Nagoya Protocol and ABS regulation.",
+            "provider":  ["Naturvårdsverket"]
+        },
+        {
+            "title": "European Commission's guide on the EU ABS regulation",
+            "short_title": "EU ABS regulation",
+            "category": ["guidance"],
+            "type": ["Web page"],
+            "search_tags": ["European Commission's guide on the EU ABS regulation","EC","Nagoya Protocol","ABS","Access and Benefit-Sharing"],
+            "phase": [],
+            "topic": ["Nagoya Protocol and ABS regulation"],
+            "level": ["Basic"],
+            "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=oj:JOC_2021_013_R_0001",
+            "description": "Guidance document from the European Commission on application and obligations under the EU ABS regulation.",
+            "provider":  ["European Commission via EUR-Lex"]
+        },        
+        {
+            "title": "ABS Clearing-House (ABSCH)",
+            "short_title": "ABSCH",
+            "category": ["guidance"],
+            "type": ["Web page"],
+            "search_tags": ["ABS Clearing-House (ABSCH)","Nagoya Protocol","ABS","Access and Benefit-Sharing"],
+            "phase": [],
+            "topic": ["Nagoya Protocol and ABS regulation"],
+            "level": ["Basic"],
+            "url": "https://absch.cbd.int/",
+            "description": "The ABS Clearing-House (ABSCH) is a platform established under the Nagoya Protocol to facilitate the implementation of access and benefit-sharing (ABS) measures. It provides information on ABS agreements, permits, and other relevant documents.",
+            "provider":  ["CBD"]
+        },        
+        {
+            "title": "Convention on BioLogical Diversity (CBD): ABS",
+            "short_title": "CBD: ABS",
+            "category": ["guidance"],
+            "type": ["Web page"],
+            "search_tags": ["Convention on BioLogical Diversity (CBD): ABS","CBD","ABS","Nagoya Protocol","Convention on Biological Diversity","Access and Benefit-Sharing"],
+            "phase": [],
+            "topic": ["Nagoya Protocol and ABS regulation"],
+            "level": ["Basic"],
+            "url": "https://www.cbd.int/abs/",
+            "description": "The Convention on Biological Diversity (CBD) is an international treaty that aims to conserve biological diversity, promote sustainable use of its components, and ensure fair and equitable sharing of benefits arising from genetic resources. The Access and Benefit-Sharing (ABS) framework under the CBD provides guidelines for accessing genetic resources and sharing the benefits derived from their use.",
+            "provider":  ["CBD"]
+        }   
     ]
 }

@@ -36,16 +36,9 @@ From a data management perspective, compliance requires strict record-keeping:
 
 * You must preserve all documentation (permits, agreements, declaration receipts) for **20 years** after the period of utilization ends.
 * Ensure your data workflows track the exact origin, sample IDs, and associated permits.
-* When publishing, you may be required to reference the Internationally Recognized Certificate of Compliance (IRCC) number.
+* When publishing, you may be required to reference the Internationally Recognized Certificate of Compliance (IRCC) number, or provide other supporting documentation demonstrating that the genetic resources were legally accessed.
 
 ## Resources
 Please find below resources concerning Nagoya Protocol and ABS in form of training, guidance and/or tools.
-<!-- at least the following resources should be added
-
-* [RDMkit on Compliance Monitoring](https://rdmkit.elixir-europe.org/compliance_monitoring#how-can-you-ethically-access-genetic-resources-of-another-country)
-* [Naturvårdsverket – Utilizing Genetic Resources](https://www.naturvardsverket.se/en/guidance/species-protection/utilizing-genetic-resources/)
-* [ABS Clearing-House (ABSCH)](https://absch.cbd.int/) 
-* [Convention on BioLogical Diversity (CBD): ABS](https://www.cbd.int/abs) -->
 
 {{< resources-per-page-topics >}}
-

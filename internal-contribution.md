@@ -147,7 +147,7 @@ The steps below outlines the mutually agreed steps in order to update the RDM-gu
     1. Add metadata header to the top of the page by copying the header in [TEMPLATE_topic.md](./TEMPLATE_topic.md).
     1. If appropriate, add links from other pages to this new page.
     1. If there is a resource, remove the commented out characters in the Resources section, change '--add topic/title--' to the topic title, and add the resource to the [resources.json](./data/resources.json) page as outlined [below](#about-resources).
-1. It is up to everyone in the editorial group to check if there are pull requests waiting to be approved. All PRs should be reviewed by another member, if the update isn't minor (i.e. unlikely that typo:s or wrong links have been included).
+1. It is up to everyone in the editorial group to check if there are pull requests waiting to be approved. All PRs should be reviewed by another member and, if approved, merged by the same member, if the update isn't minor (i.e. unlikely that typo:s or wrong links have been included). SciLifeLab Data Centre has pull request guidelines that we recommend reading: https://github.com/ScilifelabDataCentre/development-guidelines/tree/main/pull_requests. 
 
 ### About resources
 A resource is any **external** link with information that is of added value for a page (topic or data life cycle page). Note that links to internal pages should not appear in the resource sections. 
@@ -184,7 +184,6 @@ Mandatory fields:
 * **provider** - list all providers and enclose with ", e.g. "KI, KTH, SU"
 
 Optional fields:
-* **level** -  one or more of "Basic", "Intermediate", or "Advanced" (currently not used since most resources are 'Basic')
 * **DOI** - e.g. "10.17044/scilifelab.23987985", if available
 * **DOIurl** - e.g. "https://doi.org/10.17044/scilifelab.23987985.v1", if available
 * **licence** - e.g. "GPL 3.0+", if available
@@ -194,3 +193,22 @@ Note: Valid type for each resource category is stated below.
 * Training - type: Material and Course
 * Guidance - type: Web page, Video and Material
 
+### Language style guide
+
+* All English material should be written in academic English, as the primary target audience is the research community.
+* The information on the site is written in British English, so British English spellings must be used.
+* Capital letters are not used for emphasis.
+* Titles: in titles and headings, only the first word, acronyms and names are capitalised.
+* Acronyms: Spell out acronyms first time they are used. The exceptions to this rule are widely accepted acronyms e.g. DNA and RNA. In these cases, there is no need to spell out the acronym.
+* Email addresses: spell these out and make the email address the link e.g. data-management@scilifelab.se. Do not hide the email address behind a word or phrase like “contact us”.
+* Use the term "controlled access repository" instead of "restricted access repository".
+* Use the term "discipline-specific repository" instead of "domain specific repository".
+
+* Spellings:
+    * dataset(s) [spelled as one word].
+    * the plural of code is code [this is a mass noun].This refers to e.g python code.
+    * the plural of training is training [this is a mass noun].
+    * reuse [spelled without a hyphen].
+    * email [spelled without a hyphen].
+    * SciLifeLab Data Management is spelled with capitilised first letters.
+    * Open Science is spelled with capitilised first letters.

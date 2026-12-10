@@ -56,7 +56,7 @@ Most often there are information resources at your university regarding research
     <tr>
       <td><a href="https://medarbetare.su.se/en/research/your-research" target="_blank">Stockholm University</a></td>
       <td><a href = "mailto:opendata@su.se">opendata@su.se</a></td>
-      <td><a href="https://medarbetare.su.se/en/research/your-research/research-data" target="_blank">Research Data</a>, <br><a href="https://medarbetare.su.se/en/our-su/governance/rules--regulations/research/open-science-policy" target="_blank">Policy for open science</a></td>
+      <td><a href="https://medarbetare.su.se/en/research/your-research/research-data" target="_blank">Research Data</a>, <br><a href="https://medarbetare.su.se/en/our-su/governance/rules--regulations/research/open-science-policy" target="_blank">Policy for Open Science</a></td>
     </tr>
     <tr>
       <td><a href="https://internt.slu.se/en/support-services/data-management-support-for-research-and-environmental-assessment/#stod" target="_blank">SLU Swedish University of Agricultural Sciences</a></td>
@@ -64,7 +64,7 @@ Most often there are information resources at your university regarding research
       <td><a href="https://www.slu.se/en/library/manage-data/slus-data-management-policy/" target="_blank">Data management policy</a></td>
     </tr>
     <tr>
-      <td><a href="https://www.umu.se/en/library/research-data/" target="_blank">Umeå University</a></td>
+      <td><a href="https://www.umu.se/en/researcher/plan-and-implement/manage-research-data/" target="_blank">Umeå University</a></td>
       <td><a href="https://www.umu.se/en/researcher/plan-and-implement/manage-research-data/support-regarding-research-data/contact-the-research-data-support-team/" target="_blank">Contact page</a></td>
       <td><a href="https://www.umu.se/globalassets/fristaende-webbar/regelverk/forskning/forskningsdatapolicy_umu_rektor_210309_eng_checked_210309.pdf" target="_blank">Research data policy</a> (PDF),
        <br><a href="https://www.umu.se/globalassets/fristaende-webbar/regelverk/engelska/research/e28---open-access-policy-for-scientific-publishing-at-umea-university-fs-1.1-911-17.pdf" target="_blank">Open access policy</a> (PDF)
@@ -96,7 +96,7 @@ Most often there are information resources at your university regarding research
 
 ## Data Protection Officers
 
-The role of the [data protection officer](/topics/gdpr-ethical-review-glossary/#data-protection-officer)  (dataskyddsombud) is to check that the [General Data Protection Regulation (GDPR)](/topics/gdpr-ethical-review-glossary/#gdpr-general-data-protection-regulation) is complied with within the organisation. If [personal data](/topics/gdpr-ethical-review-glossary/#personal-data) is processed in your research, you should report this to your institute’s Data Protection Officer (DPO).
+The role of the [data protection officer](/topics/gdpr-glossary/#data-protection-officer)  (dataskyddsombud) is to check that the [General Data Protection Regulation (GDPR)](/topics/gdpr-glossary/#gdpr-general-data-protection-regulation) is complied with within the organisation. If [personal data](/topics/gdpr-glossary/#personal-data) is processed in your research, you should report this to your institute’s Data Protection Officer (DPO).
 
 <div class="table-responsive">
   <table class="table table-hover table-bordered">
@@ -150,8 +150,8 @@ The role of the [data protection officer](/topics/gdpr-ethical-review-glossary/#
     </tr>
     <tr>
       <td>Umeå University</td>
-      <td><a href = "mailto:pulo@umu.se">pulo@umu.se</a></td>
-      <td><a href="https://www.aurora.umu.se/stod-och-service/rad-och-riktlinjer/juridik-och-personuppgifter/personuppgifter" target="_blank">Personuppgifter</a></td>
+      <td><a href = "mailto:dataskydd@umu.se">dataskydd@umu.se</a></td>
+      <td><a href="https://www.umu.se/en/researcher/plan-and-implement/plan-a-project/process-personal-data-in-research/about-personal-data-in-research/" target="_blank">Personal data in research</a></td>
     </tr>
     <tr>
       <td>University of Gothenburg</td>
@@ -174,7 +174,7 @@ The role of the [data protection officer](/topics/gdpr-ethical-review-glossary/#
 
 
 ## Related policies and guidelines
-* National Library of Sweden - <a href="https://openscience.se/en/national-guidelines-for-open-science" target="_blank">Natio­nal guide­li­nes for open science</a>
+* National Library of Sweden - <a href="https://openscience.se/en/national-guidelines-for-open-science" target="_blank">Natio­nal guide­li­nes for Open Science</a>
 * Swedish National Data Service (SND) - <a href="https://researchdata.se/en/manage-data" target="_blank">Manage data</a>
 * Swedish Research Council - <a href="https://www.vr.se/english/mandates/ethics/good-research-practice---new-edition.html" target="_blank">Good research practice (2024)</a>, <a href="https://www.vr.se/english/mandates/open-science/open-access-to-research-data/the-swedish-research-councils-recommendation.html" target="_blank">Recommendations of open access to research data</a>
 * Formas - <a href="https://formas.se/en/start-page/applying-for-funding/how-it-works/good-to-know-before-you-apply.html#h-Openaccesstoresearchresultsanddata" target="_blank">Requirements for open access to research results and data</a>

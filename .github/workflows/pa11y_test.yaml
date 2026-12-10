@@ -22,9 +22,9 @@ jobs:
               uses: actions/checkout@v7
 
             - name: Set up Node.js 22.x
-              uses: actions/setup-node@v6
+              uses: actions/setup-node@v7
               with:
-                node-version: 24.x
+                node-version: 26.x
             
             - name: Install Pa11y CI
               run: npm install -g pa11y-ci
@@ -33,5 +33,5 @@ jobs:
               run: |
                 pa11y-ci \
                   --config ${GITHUB_WORKSPACE}/.github/pa11y.config \
-                  --sitemap https://data-guidelines.scilifelab.se/sitemap.xml \
-                  --sitemap-exclude 'https://data-guidelines.scilifelab.se/files'
+                  --sitemap https://rdm-guidelines.scilifelab.se/sitemap.xml \
+                  --sitemap-exclude 'https://rdm-guidelines.scilifelab.se/files'

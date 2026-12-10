@@ -9,7 +9,7 @@ toc: True
 In the era of FAIR (Findable, Accessible, Interoperable and Reusable) and Open Science, **all research outputs** should be shared and made available to the public. This includes the code and workflows produced during the course of the research project. This page, while not exhaustive, aims to give an introduction to the topic of FAIR code. 
 
 <a class="link-teal" href="/topics/fair-principles"><b>Learn more about the FAIR principles <i class="bi bi-arrow-right-square"></i></b></a><br><br>
-<a class="link-teal" href="https://openscience.se/en" target="_blank"><b>Learn more about Open science <i class="bi bi-box-arrow-up-right"></i></b></a>
+<a class="link-teal" href="/topics/open-science" target="_blank"><b>Learn more about Open Science <i class="bi bi-arrow-right-square"></i></b></a>
 <br><br>
 
 ## What are code & workflows?
@@ -47,7 +47,7 @@ Openly sharing code and workflows not only fulfils key scientific and ethical pr
 
 How you share code and workflows depends on your goals; whether you seek transparency, collaboration, or community contributions. Keep in mind that your objectives may evolve over time, and every step towards FAIR practices adds value.  
 
-<a class="link-teal" href="https://github.com/ScilifelabDataCentre/open-science-checklists/blob/main/open_software_checklist.md" target="_blank"> <b>Consult the SciLifeLab Open Science Software Checklist for comprehensive guidance <i class="bi bi-box-arrow-up-right"></i></b></a>
+<a class="link-teal" href="https://github.com/ScilifelabDataCentre/open-science-checklists/blob/main/open_code_checklist/open_code_checklist.md" target="_blank"> <b>Consult the SciLifeLab Open Code Checklist for comprehensive guidance <i class="bi bi-box-arrow-up-right"></i></b></a>
 
 ### Where can code and workflows be shared?
 
@@ -61,11 +61,11 @@ For software, consider publishing in a dedicated software journal (e.g. <a href=
 
 <a class="link-teal" href="https://docs.github.com/en/repositories/archiving-a-github-repository/referencing-and-citing-content" target="_blank"><b>Referencing and citing content on GitHub <i class="bi bi-box-arrow-up-right"></i></b></a>
 
-### Tips & Tricks
+### Tips & tricks
 
 - Start from a template or "cookie cutter" to streamline setup, and follow best practices. 
 - Write readable code by using meaningful variable names, a logical structure, and clear comments. Some coding languages offer packages/tools that lint and format code for consistency. 
-- Expand your README file beyond the basics. See our [README topic page](https://data-guidelines.scilifelab.se/topics/readme-files) for inspiration. 
+- Expand your README file beyond the basics. See our [README topic page](/topics/readme-files) for inspiration. 
 - Ask a colleague to test whether they can access and understand how to use the code.
 - Remember to cite your code in your research publications.
 

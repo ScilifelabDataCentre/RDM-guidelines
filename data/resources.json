@@ -1464,6 +1464,19 @@
             "url": "https://www.naturvardsverket.se/en/guidance/species-protection/utilizing-genetic-resources/",
             "description": "Guidance from the Swedish Environmental Protection Agency (Naturvårdsverket) on how to ethically access genetic resources of another country, and how to comply with the Nagoya Protocol and ABS regulation.",
             "provider":  ["Naturvårdsverket"]
+        },
+        {
+            "title": "European Commission's guide on the EU ABS regulation",
+            "short_title": "EU ABS regulation",
+            "category": ["guidance"],
+            "type": ["Web page"],
+            "search_tags": ["European Commission's guide on the EU ABS regulation","EC","Nagoya Protocol","ABS","Access and Benefit-Sharing"],
+            "phase": [],
+            "topic": ["Nagoya Protocol and ABS regulation"],
+            "level": ["Basic"],
+            "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=oj:JOC_2021_013_R_0001",
+            "description": "Guidance document from the European Commission on application and obligations under the EU ABS regulation.",
+            "provider":  ["European Commission via EUR-Lex"]
         },        
         {
             "title": "ABS Clearing-House (ABSCH)",

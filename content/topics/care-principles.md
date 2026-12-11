@@ -7,10 +7,14 @@ toc: True
 
 # CARE principles
 
-While the [FAIR principles](/topics/fair-principles) focuses on machine availability of data, the CARE principles aim at protecting indigenous people's rights to governance indigenous data. In <a href="https://doi.org/10.5334/dsj-2020-043" target="_blank">Carroll, et al (2020)</a> CARE was defined as Collective benefit, Authority to control, Responsibility, and Ethics. In <a href="https://doi.org/10.1038/s41559-023-02161-2" target="_blank">Jennings, et al 2023</a> these principles, and how they can be applied by institutions and researchers within the biodiversity field, are explained. Below, please find an adaptation of this article, principle by principle (click on the buttons for detailed information).
+The CARE principles for Indigenous Data Governance are complementary to the [FAIR principles](/topics/fair-principles). While FAIR (Findable, Accessible, Interoperable, Reusable) focuses on data attributes to enhance machine-readability and data reuse, CARE (Collective benefit, Authority to control, Responsibility, Ethics) addresses the human behaviors, governance structures, and ethical responsibilities that ensure data justice for Indigenous Peoples and local communities. 
+
+**What counts as Indigenous data?** Data about Indigenous Peoples, and data from their lands, waters, and resources. This includes species occurrences, eDNA, biological samples, and genomic data collected on Indigenous territories, not only data about people.
+
+Below, each of the principles and their sub-principles are explained, adapted for life science researchers.
 
 ## Collective benefit
-Data and metadata should be easy to find by both humans and computer systems. Basic machine readable descriptive metadata allows the discovery of interesting datasets and services.
+Data ecosystems should be designed and function in ways that enable Indigenous Peoples and local communities to derive benefit from the data.
 
 <div class="mb-3">
   <button class="btn btn-round btn-expandable" data-bs-toggle="collapse" href="#collapseC1" role="button" aria-expanded="false" aria-controls="collapseC1">
@@ -20,30 +24,11 @@ Data and metadata should be easy to find by both humans and computer systems. Ba
 
   <div class="collapse" id="collapseC1">
     <div class="card">
-      <div class="card-header"><h3>C1: </h3></div>
+      <!--- <div class="card-header"><h3>C1: </h3></div> --->
       <div class="card-body">
       <span>
-        <b>Explanation:</b> 	<br><br>
-        <b>Action:</b> 
-      </span>
-      </div>
-    </div>  
-  </div>
-</div>
-
-<div class="mb-3">
-  <button class="btn btn-round btn-expandable" data-bs-toggle="collapse" href="#collapseC2" role="button" aria-expanded="false" aria-controls="collapseC2">
-    C2: For equitable outcomes
-    <i class="bi bi-chevron-double-down"></i>
-  </button>
-
-  <div class="collapse" id="collapseC2">
-    <div class="card">
-      <div class="card-header"><h3>C2: </h3></div>
-      <div class="card-body">
-      <span>
-        <b>Explanation:</b> 	<br><br>
-        <b>Action:</b> 
+        <b>Explanation:</b> Life science frameworks and innovations should actively value and integrate local community priorities, ensuring that data generation drives inclusive progress rather than purely academic advancement.<br><br>
+        <b>Action:</b> Prior to launching your study, meet with community authorities or patient advocacy groups to discuss how your biological or genetic research questions and data can serve the health, conservation, or environmental goals *they* have prioritized.
       </span>
       </div>
     </div>  
@@ -52,17 +37,17 @@ Data and metadata should be easy to find by both humans and computer systems. Ba
 
 <div class="mb-3">
   <button class="btn btn-round btn-expandable" data-bs-toggle="collapse" href="#collapseC3" role="button" aria-expanded="false" aria-controls="collapseC3">
-    C3: For improved governance and citizen engagement
+    C2: For improved governance and citizen engagement
     <i class="bi bi-chevron-double-down"></i>
   </button>
 
   <div class="collapse" id="collapseC3">
     <div class="card">
-      <div class="card-header"><h3>C3: </h3></div>
+      <!--- <div class="card-header"><h3>C3: </h3></div> --->
       <div class="card-body">
       <span>
-        <b>Explanation:</b> 	<br><br>
-        <b>Action:</b> 
+        <b>Explanation:</b> Data collection and analysis must empower Indigenous Peoples and communities to engage more effectively in decision-making and data-driven governance regarding their own lands, resources and health systems.	<br><br>
+        <b>Action:</b> Deliver easily interpretable, high-level summaries of your data and genomic/environmental findings directly to the community’s governance bodies before publishing openly, ensuring they can use the findings for internal resource planning or policy development. 
       </span>
       </div>
     </div>  
@@ -70,8 +55,29 @@ Data and metadata should be easy to find by both humans and computer systems. Ba
 </div>
 <br>
 
+<div class="mb-3">
+  <button class="btn btn-round btn-expandable" data-bs-toggle="collapse" href="#collapseC2" role="button" aria-expanded="false" aria-controls="collapseC2">
+    C3: For equitable outcomes
+    <i class="bi bi-chevron-double-down"></i>
+  </button>
+
+  <div class="collapse" id="collapseC2">
+    <div class="card">
+      <!--- <div class="card-header"><h3>C2: </h3></div> --->
+      <div class="card-body">
+      <span>
+        <b>Explanation:</b> The benefits resulting from the use of data—such as medical discoveries, commercial treatments, or conservation strategies—must be shared equitably with the communities from which the data or biological materials originated.<br><br>
+        <b>Action:</b> Agree early with the community on how benefits will be shared. Secure funding within your grant proposals to hire local community experts as formal co-investigators or research staff, and recognize contributions throughout the workflow, including them as co-authors on subsequent publications. 
+      </span>
+      </div>
+    </div>  
+  </div>
+</div>
+
+
 ## Authority to control
 
+Indigenous Peoples’ rights and interests in their data must be recognized, and their authority to determine how data are governed must be supported.
 
 <div class="mb-3">
   <button class="btn btn-round btn-expandable" data-bs-toggle="collapse" href="#collapseA1" role="button" aria-expanded="false" aria-controls="collapseA1">
@@ -81,11 +87,11 @@ Data and metadata should be easy to find by both humans and computer systems. Ba
 
   <div class="collapse" id="collapseA1">
     <div class="card">
-      <div class="card-header"><h3>A1: </h3></div>
+      <!--- <div class="card-header"><h3>A1: </h3></div> --->
       <div class="card-body">
       <span>
-        <b>Explanation:</b> 	<br><br>
-        <b>Action:</b> 
+        <b>Explanation:</b> Traditional boundaries and inherent rights regarding indigenous knowledge, cultural expressions, and biological samples must be formally acknowledged by researchers and tracking systems alike.<br><br>
+        <b>Action:</b> Formally establish institutional principles or research agreements that acknowledge the community's sovereign rights over their data. Where possible, utilize existing legal or community frameworks (such as Material Transfer Agreements and data use agreements, or prior informed consent and mutually agreed terms under the [Nagoya Protocol](/topics/nagoya-protocol-and-abs-regulation)) to codify these rights early. 
       </span>
       </div>
     </div>  
@@ -100,11 +106,11 @@ Data and metadata should be easy to find by both humans and computer systems. Ba
 
   <div class="collapse" id="collapseA2">
     <div class="card">
-      <div class="card-header"><h3>A2: </h3></div>
+      <!--- <div class="card-header"><h3>A2: </h3></div> --->
       <div class="card-body">
       <span>
-        <b>Explanation:</b> 	<br><br>
-        <b>Action:</b> 
+        <b>Explanation:</b> Communities require access to high-quality, disaggregated data concerning their peoples and lands so that they may effectively govern their own populations and resources.<br><br>
+        <b>Action:</b> Make sure the community can access the data collected with them or on their lands, in a usable format. When working with massive geospatial, environmental, or global epidemiological datasets, ensure data points are categorized and disaggregated in ways that allow local authorities to easily pull out and utilize relevant metrics specific to their community.
       </span>
       </div>
     </div>  
@@ -119,11 +125,11 @@ Data and metadata should be easy to find by both humans and computer systems. Ba
 
   <div class="collapse" id="collapseAccess3">
     <div class="card">
-      <div class="card-header"><h3>A3: </h3></div>
+      <!--- <div class="card-header"><h3>A3: </h3></div> --->
       <div class="card-body">
       <span>
-        <b>Explanation:</b> 	<br><br>
-        <b>Action:</b> 
+        <b>Explanation:</b> Indigenous Peoples must have the ultimate authority to guide and steward how external parties interact with, store, and share data about their communities.<br><br>
+        <b>Action:</b> Do not rely on a standard "one-time" consent process. Implement continuous or dynamic consent mechanisms, ensuring communities retain the right to review secondary uses of their biomedical or ecological data, or to completely withdraw/re-consent as studies evolve. Choose a repository and access level that respects these conditions. Data released openly (e.g. in [ENA](https://www.ebi.ac.uk/ena/browser/home) or [GBIF](https://www.gbif.org/)) are copied widely and cannot be fully withdrawn, so decide before submission.
       </span>
       </div>
     </div>  
@@ -133,6 +139,7 @@ Data and metadata should be easy to find by both humans and computer systems. Ba
 
 ## Responsibility
 
+Those working with Indigenous data have a responsibility to share how those data are used to foster trust, build capacity, and respect the languages and worldviews of the data-linked communities.
 
 <div class="mb-3">
   <button class="btn btn-round btn-expandable" data-bs-toggle="collapse" href="#collapseR1" role="button" aria-expanded="false" aria-controls="collapseR1">
@@ -142,11 +149,11 @@ Data and metadata should be easy to find by both humans and computer systems. Ba
 
   <div class="collapse" id="collapseR1">
     <div class="card">
-      <div class="card-header"><h3>R1: </h3></div>
+      <!--- <div class="card-header"><h3>R1: </h3></div> --->
       <div class="card-body">
       <span>
-        <b>Explanation:</b> 	<br><br>
-        <b>Action:</b> 
+        <b>Explanation:</b> Scientific data stewardship requires a foundation of long-term trust, transparency, and reciprocal, non-extractive relationships with the people to whom the data relate.<br><br>
+        <b>Action:</b> Agree at the start of the project how the community will be kept informed and review results before publication. Work collectively to identify and handle sensitive data points—such as vulnerable localized species, culturally important sites, or private community health trends—to address potential privacy and reputational risks before public dissemination.
       </span>
       </div>
     </div>  
@@ -161,11 +168,11 @@ Data and metadata should be easy to find by both humans and computer systems. Ba
 
   <div class="collapse" id="collapseR2">
     <div class="card">
-      <div class="card-header"><h3>R2: </h3></div>
+      <!--- <div class="card-header"><h3>R2: </h3></div> --->
       <div class="card-body">
       <span>
-        <b>Explanation:</b> 	<br><br>
-        <b>Action:</b> 
+        <b>Explanation:</b> Researchers should actively foster local scientific and digital infrastructure, creating opportunities for communities to manage and analyze their own data collections.<br><br>
+        <b>Action:</b> Incorporate capacity-building initiatives into your project plan and budget. Dedicate lab resources, workshops, or training stipends to help community members build skills in digital infrastructure, sample collection, or data stewardship.
       </span>
       </div>
     </div>  
@@ -180,11 +187,11 @@ Data and metadata should be easy to find by both humans and computer systems. Ba
 
   <div class="collapse" id="collapseR3">
     <div class="card">
-      <div class="card-header"><h3>R3: </h3></div>
+      <!--- <div class="card-header"><h3>R3: </h3></div> --->
       <div class="card-body">
       <span>
-        <b>Explanation:</b> 	<br><br>
-        <b>Action:</b> 
+        <b>Explanation:</b> Repositories and datasets must respect and accurately reflect the diverse languages, cultural contexts, and distinct worldviews of the communities from which they were sourced.<br><br>
+        <b>Action:</b> Register your project on the [Local Contexts](https://localcontexts.org/) Hub and add the relevant Notice (e.g. the Biocultural (BC) or Traditional Knowledge (TK) Notice) to the metadata of your open-access repository submissions (e.g. ENA) to clearly mark cultural origins and context. Where agreed, also record Indigenous names alongside scientific ones, such as Sámi place names or species names.
       </span>
       </div>
     </div>  
@@ -194,6 +201,7 @@ Data and metadata should be easy to find by both humans and computer systems. Ba
 
 ## Ethics
 
+Indigenous Peoples’ rights and well-being must be the primary consideration across all stages of the data life cycle and across future data reuse scenarios.
 
 <div class="mb-3">
   <button class="btn btn-round btn-expandable" data-bs-toggle="collapse" href="#collapseE1" role="button" aria-expanded="false" aria-controls="collapseE1">
@@ -203,11 +211,11 @@ Data and metadata should be easy to find by both humans and computer systems. Ba
 
   <div class="collapse" id="collapseE1">
     <div class="card">
-      <div class="card-header"><h3>E1: </h3></div>
+      <!--- <div class="card-header"><h3>E1: </h3></div> --->
       <div class="card-body">
       <span>
-        <b>Explanation:</b> 	<br><br>
-        <b>Action:</b> 
+        <b>Explanation:</b> Research ethics must extend beyond basic institutional guidelines to actively predict, minimize, and remedy group-level harms while maximizing tangible benefits through local lenses.<br><br>
+        <b>Action:</b> Conduct rigorous "group harm" assessments with a designated Community Advisory Board (CAB) to evaluate whether publicizing specific genetic variants or local ecological data could lead to external discrimination, health insurance biases, or localized poaching risks. Generalize or restrict sensitive data where needed. 
       </span>
       </div>
     </div>  
@@ -222,11 +230,11 @@ Data and metadata should be easy to find by both humans and computer systems. Ba
 
   <div class="collapse" id="collapseE2">
     <div class="card">
-      <div class="card-header"><h3>E2:</h3></div>
+      <!--- <div class="card-header"><h3>E2:</h3></div> --->
       <div class="card-body">
       <span>
-        <b>Explanation:</b> 	<br><br>
-        <b>Action:</b> 
+        <b>Explanation:</b> Data governance practices should actively work to remedy historical power imbalances, addressing ethical issues regarding equity, social justice, and systemic resource exploitation.<br><br>
+        <b>Action:</b> Maintain absolute transparency regarding any potential financial gains, patent applications, or commercialized products arising from your life science research, and agree on clear, legally binding benefit-sharing arrangements from the outset.
       </span>
       </div>
     </div>  
@@ -241,11 +249,11 @@ Data and metadata should be easy to find by both humans and computer systems. Ba
 
   <div class="collapse" id="collapseE3">
     <div class="card">
-      <div class="card-header"><h3>E3: </h3></div>
+      <!--- <div class="card-header"><h3>E3: </h3></div> --->
       <div class="card-body">
       <span>
-        <b>Explanation:</b> 	<br><br>
-        <b>Action:</b> 
+        <b>Explanation:</b> Ethical data practices must anticipate long-term data curation, secondary analysis, and future repository archiving, ensuring data governance remains intact long after the original study concludes.<br><br>
+        <b>Action:</b> Ensure your long-term data management plans explicitly adhere to the community's reuse guidelines. Use robust provenance metadata tracking to ensure future researchers who access the archived dataset are always met with clear rules regarding community affiliation, reuse boundaries, and instructions for processing data disposal requests.
       </span>
       </div>
     </div>  

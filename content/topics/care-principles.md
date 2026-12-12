@@ -24,11 +24,11 @@ Data ecosystems should be designed and function in ways that enable Indigenous P
 
   <div class="collapse" id="collapseC1">
     <div class="card">
-      <!--- <div class="card-header"><h3>C1: </h3></div> --->
+      <div class="card-header"><h3>C1: Collective benefit for inclusive development and innovation</h3></div>
       <div class="card-body">
       <span>
         <b>Explanation:</b> Life science frameworks and innovations should actively value and integrate local community priorities, ensuring that data generation drives inclusive progress rather than purely academic advancement.<br><br>
-        <b>Action:</b> Prior to launching your study, meet with community authorities or patient advocacy groups to discuss how your biological or genetic research questions and data can serve the health, conservation, or environmental goals *they* have prioritized.
+        <b>Action:</b> Prior to launching your study, meet with community authorities or patient advocacy groups to discuss how your biological or genetic research questions and data can serve the health, conservation, or environmental goals <i>they</i> have prioritized.
       </span>
       </div>
     </div>  
@@ -36,14 +36,14 @@ Data ecosystems should be designed and function in ways that enable Indigenous P
 </div>
 
 <div class="mb-3">
-  <button class="btn btn-round btn-expandable" data-bs-toggle="collapse" href="#collapseC3" role="button" aria-expanded="false" aria-controls="collapseC3">
+  <button class="btn btn-round btn-expandable" data-bs-toggle="collapse" href="#collapseC2" role="button" aria-expanded="false" aria-controls="collapseC2">
     C2: For improved governance and citizen engagement
     <i class="bi bi-chevron-double-down"></i>
   </button>
 
-  <div class="collapse" id="collapseC3">
+  <div class="collapse" id="collapseC2">
     <div class="card">
-      <!--- <div class="card-header"><h3>C3: </h3></div> --->
+      <div class="card-header"><h3>C2: Collective benefit for improved governance and citizen engagement</h3></div>
       <div class="card-body">
       <span>
         <b>Explanation:</b> Data collection and analysis must empower Indigenous Peoples and communities to engage more effectively in decision-making and data-driven governance regarding their own lands, resources and health systems.	<br><br>
@@ -53,17 +53,16 @@ Data ecosystems should be designed and function in ways that enable Indigenous P
     </div>  
   </div>
 </div>
-<br>
 
 <div class="mb-3">
-  <button class="btn btn-round btn-expandable" data-bs-toggle="collapse" href="#collapseC2" role="button" aria-expanded="false" aria-controls="collapseC2">
+  <button class="btn btn-round btn-expandable" data-bs-toggle="collapse" href="#collapseC3" role="button" aria-expanded="false" aria-controls="collapseC3">
     C3: For equitable outcomes
     <i class="bi bi-chevron-double-down"></i>
   </button>
 
-  <div class="collapse" id="collapseC2">
+  <div class="collapse" id="collapseC3">
     <div class="card">
-      <!--- <div class="card-header"><h3>C2: </h3></div> --->
+      <div class="card-header"><h3>C3: Collective benefit for equitable outcomes</h3></div>
       <div class="card-body">
       <span>
         <b>Explanation:</b> The benefits resulting from the use of data—such as medical discoveries, commercial treatments, or conservation strategies—must be shared equitably with the communities from which the data or biological materials originated.<br><br>
@@ -73,7 +72,7 @@ Data ecosystems should be designed and function in ways that enable Indigenous P
     </div>  
   </div>
 </div>
-
+<br>
 
 ## Authority to control
 
@@ -87,11 +86,11 @@ Indigenous Peoples’ rights and interests in their data must be recognized, and
 
   <div class="collapse" id="collapseA1">
     <div class="card">
-      <!--- <div class="card-header"><h3>A1: </h3></div> --->
+      <div class="card-header"><h3>A1: Authority to control - recognizing rights and interests</h3></div>
       <div class="card-body">
       <span>
         <b>Explanation:</b> Traditional boundaries and inherent rights regarding indigenous knowledge, cultural expressions, and biological samples must be formally acknowledged by researchers and tracking systems alike.<br><br>
-        <b>Action:</b> Formally establish institutional principles or research agreements that acknowledge the community's sovereign rights over their data. Where possible, utilize existing legal or community frameworks (such as Material Transfer Agreements and data use agreements, or prior informed consent and mutually agreed terms under the [Nagoya Protocol](/topics/nagoya-protocol-and-abs-regulation)) to codify these rights early. 
+        <b>Action:</b> Formally establish institutional principles or research agreements that acknowledge the community's sovereign rights over their data. Where possible, utilize existing legal or community frameworks (such as Material Transfer Agreements and data use agreements, or prior informed consent and mutually agreed terms under the <a href="/topics/nagoya-protocol-and-abs-regulation" target="_blank">Nagoya Protocol</a>) to codify these rights early. 
       </span>
       </div>
     </div>  
@@ -106,7 +105,7 @@ Indigenous Peoples’ rights and interests in their data must be recognized, and
 
   <div class="collapse" id="collapseA2">
     <div class="card">
-      <!--- <div class="card-header"><h3>A2: </h3></div> --->
+      <div class="card-header"><h3>A2: Authority to control - data for governance</h3></div>
       <div class="card-body">
       <span>
         <b>Explanation:</b> Communities require access to high-quality, disaggregated data concerning their peoples and lands so that they may effectively govern their own populations and resources.<br><br>
@@ -123,13 +122,13 @@ Indigenous Peoples’ rights and interests in their data must be recognized, and
     <i class="bi bi-chevron-double-down"></i>
   </button>
 
-  <div class="collapse" id="collapseAccess3">
+  <div class="collapse" id="collapseA3">
     <div class="card">
-      <!--- <div class="card-header"><h3>A3: </h3></div> --->
+      <div class="card-header"><h3>A3: Authority to control - governance of data</h3></div>
       <div class="card-body">
       <span>
         <b>Explanation:</b> Indigenous Peoples must have the ultimate authority to guide and steward how external parties interact with, store, and share data about their communities.<br><br>
-        <b>Action:</b> Do not rely on a standard "one-time" consent process. Implement continuous or dynamic consent mechanisms, ensuring communities retain the right to review secondary uses of their biomedical or ecological data, or to completely withdraw/re-consent as studies evolve. Choose a repository and access level that respects these conditions. Data released openly (e.g. in [ENA](https://www.ebi.ac.uk/ena/browser/home) or [GBIF](https://www.gbif.org/)) are copied widely and cannot be fully withdrawn, so decide before submission.
+        <b>Action:</b> Do not rely on a standard "one-time" consent process. Implement continuous or dynamic consent mechanisms, ensuring communities retain the right to review secondary uses of their biomedical or ecological data, or to completely withdraw/re-consent as studies evolve. Choose a repository and access level that respects these conditions. Data released openly (e.g. in <a href="https://www.ebi.ac.uk/ena/browser/home" target="_blank">European Nucleotide Archive</a> (ENA) or <a href="https://www.gbif.org/" target="_blank">Global Biodiversity Information Facility</a> (GBIF)) are copied widely and cannot be fully withdrawn, so decide before submission.
       </span>
       </div>
     </div>  
@@ -149,7 +148,7 @@ Those working with Indigenous data have a responsibility to share how those data
 
   <div class="collapse" id="collapseR1">
     <div class="card">
-      <!--- <div class="card-header"><h3>R1: </h3></div> --->
+      <div class="card-header"><h3>R1: Responsibility for positive relationships</h3></div>
       <div class="card-body">
       <span>
         <b>Explanation:</b> Scientific data stewardship requires a foundation of long-term trust, transparency, and reciprocal, non-extractive relationships with the people to whom the data relate.<br><br>
@@ -168,7 +167,7 @@ Those working with Indigenous data have a responsibility to share how those data
 
   <div class="collapse" id="collapseR2">
     <div class="card">
-      <!--- <div class="card-header"><h3>R2: </h3></div> --->
+      <div class="card-header"><h3>R2: Responsibility for expanding capability and capacity</h3></div>
       <div class="card-body">
       <span>
         <b>Explanation:</b> Researchers should actively foster local scientific and digital infrastructure, creating opportunities for communities to manage and analyze their own data collections.<br><br>
@@ -187,11 +186,11 @@ Those working with Indigenous data have a responsibility to share how those data
 
   <div class="collapse" id="collapseR3">
     <div class="card">
-      <!--- <div class="card-header"><h3>R3: </h3></div> --->
+      <div class="card-header"><h3>R3: Responsibility for Indigenous languages and worldviews</h3></div>
       <div class="card-body">
       <span>
         <b>Explanation:</b> Repositories and datasets must respect and accurately reflect the diverse languages, cultural contexts, and distinct worldviews of the communities from which they were sourced.<br><br>
-        <b>Action:</b> Register your project on the [Local Contexts](https://localcontexts.org/) Hub and add the relevant Notice (e.g. the Biocultural (BC) or Traditional Knowledge (TK) Notice) to the metadata of your open-access repository submissions (e.g. ENA) to clearly mark cultural origins and context. Where agreed, also record Indigenous names alongside scientific ones, such as Sámi place names or species names.
+        <b>Action:</b> Register your project on the <a href="https://localcontexts.org/" target="_blank">Local Contexts</a> Hub and add the relevant <b>Notice</b> (e.g. the BioCultural (BC) or Traditional Knowledge (TK) Notice) to the metadata of your open-access repository submissions (e.g. <a href="https://www.ebi.ac.uk/ena/browser/home" target="_blank">European Nucleotide Archive</a> (ENA)) to clearly mark cultural origins and context. Where agreed, also record Indigenous names alongside scientific ones, such as Sámi place names or species names.
       </span>
       </div>
     </div>  
@@ -211,7 +210,7 @@ Indigenous Peoples’ rights and well-being must be the primary consideration ac
 
   <div class="collapse" id="collapseE1">
     <div class="card">
-      <!--- <div class="card-header"><h3>E1: </h3></div> --->
+      <div class="card-header"><h3>E1: Ethics for minimizing harm and maximizing benefit</h3></div>
       <div class="card-body">
       <span>
         <b>Explanation:</b> Research ethics must extend beyond basic institutional guidelines to actively predict, minimize, and remedy group-level harms while maximizing tangible benefits through local lenses.<br><br>
@@ -230,7 +229,7 @@ Indigenous Peoples’ rights and well-being must be the primary consideration ac
 
   <div class="collapse" id="collapseE2">
     <div class="card">
-      <!--- <div class="card-header"><h3>E2:</h3></div> --->
+      <div class="card-header"><h3>E2: Ethics for justice</h3></div>
       <div class="card-body">
       <span>
         <b>Explanation:</b> Data governance practices should actively work to remedy historical power imbalances, addressing ethical issues regarding equity, social justice, and systemic resource exploitation.<br><br>
@@ -249,7 +248,7 @@ Indigenous Peoples’ rights and well-being must be the primary consideration ac
 
   <div class="collapse" id="collapseE3">
     <div class="card">
-      <!--- <div class="card-header"><h3>E3: </h3></div> --->
+      <div class="card-header"><h3>E3: Ethics for future use</h3></div>
       <div class="card-body">
       <span>
         <b>Explanation:</b> Ethical data practices must anticipate long-term data curation, secondary analysis, and future repository archiving, ensuring data governance remains intact long after the original study concludes.<br><br>

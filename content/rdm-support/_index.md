@@ -18,7 +18,7 @@ menu:
     <img src="/img/logos/rdm-logo.PNG" alt="RDM logo" class="img-fluid"><br>
   </div>
   <div class="col-md-9">
-    SciLifeLab Data Management Support offers tools, guidance, training and hands-on support to anyone involved in life science research that is affiliated with a Swedish university or research institute.<br><br>
+    SciLifeLab Data Management offers tools, guidance, training and hands-on support to anyone involved in life science research that is affiliated with a Swedish university or research institute.<br><br>
     We support various RDM aspects, such as publishing data in repositories, sharing data and code, writing data management plans (DMPs), guidance on working with sensitive human data, guidance on implementing the FAIR principles and adhering to Open Science and much more.
   </div>
 </div>
@@ -43,16 +43,16 @@ menu:
 
   <h3><b>Want to publish data in a repository?</b></h3><br>
   <p class="card-text">We can guide and help you with submitting your data to the relevant international data repositories. In cases where no suitable discipline-specific repository exist, the SciLifeLab Data Repository may be used.<br></p>
-  <a class="link-black" href="https://nbis.se/services/data-submission-support/apply" target="_blank"><b>Apply for data submission support  <i class="bi bi-box-arrow-up-right"></i></b></a><br>
+  <a class="link-black" href="https://nbis.se/services/data-submission-support/apply" target="_blank"><b>Apply for data submission support  <i class="bi bi-box-arrow-up-right"></i></b></a><br><br>
   <a class="link-black" href="https://figshare.scilifelab.se" target="_blank"><b>Go to the SciLifeLab Data Repository <i class="bi bi-box-arrow-up-right"></i></b></a>
 </div>
 <br><br>
 <div class="row mt-2">
 <div class="col-md-6">
 
-**SciLifeLab Data Management Support** is a collaboration between NBIS (National Bioinformatics Infrastructure Sweden) and SciLifeLab Data Centre. SciLifeLab Data Centre is a central SciLifeLab unit responsible for IT and data management needs. NBIS is SciLifeLab’s bioinformatics platform, offering bioinformatics support, infrastructure and tools, including data management expertise.
+**SciLifeLab Data Management ** is a collaboration between NBIS (National Bioinformatics Infrastructure Sweden) and SciLifeLab Data Centre. SciLifeLab Data Centre is a central SciLifeLab unit responsible for IT and data management needs. NBIS is SciLifeLab’s bioinformatics platform, offering bioinformatics support, infrastructure and tools, including data management expertise.
 <br><br>
-To the right you can find a digital flyer about the SciLifeLab Data Management Support. <br><br>
+To the right you can find a digital flyer about the SciLifeLab Data Management. <br><br>
 
 </div>
   <div class="col-md-2 offset-md-1">

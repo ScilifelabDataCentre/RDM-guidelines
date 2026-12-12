@@ -1,7 +1,7 @@
 ---
 title: Metadata
 category: Other
-tags: ["ontologies", "ontology", "data types", "file formats", "metadata standards","genomics data", "imaging data","structural data","metabolomics data","lipidomics data","proteomics data","ENA checklists","metadata templates", "data dictionaries"]
+tags: ["ontologies", "ontology", "data types", "metadata standards", "metadata formats", "ENA checklists", "metadata templates", "data dictionaries", "cellular and molecular imaging data", "genomics data", "metabolomics and exposomics data", "proteomics data", "spatial omics data", "structural biology data"]
 toc: True
 ---
 
@@ -12,11 +12,11 @@ Metadata is needed at several levels to describe the study, the samples, the exp
 Researchers are strongly encouraged to use community metadata standards where these are in place (see further down) and are recommended doing so already from the beginning of the project. Data repositories may also provide guidance about appropriate metadata standards and requirements e.g. the European Nucleotide Archive (ENA) have sample checklists. We provide templates for some of these checklists, see further on [Data type guide - ENA Sample Checklists](/data-type-guide/?resource=ena-checklists). Structuring the metadata in a way that conforms to the suitable repository from the beginning enables data submission without having to reformat the metadata.
 
 
-<a class="link-teal" href="https://www.ebi.ac.uk/ena/submit/checklists" target="_blank"><b>Browse ENA checklists <i class="bi bi-box-arrow-up-right"></i></b></a>
+<a class="link-teal" href="https://www.ebi.ac.uk/ena/browser/checklists" target="_blank"><b>Browse ENA checklists <i class="bi bi-box-arrow-up-right"></i></b></a>
 
 ## Ontologies
 
-Ontologies, controlled vocabularies and data dictionaries are used to standardize the language used to describe the metadata. Think of the many ways to write that the organism is human (human, Human, homo sapiens, H. sapiens, Homo Sapiens, man, etc), using an ontology such as <a href="https://www.ebi.ac.uk/ols/ontologies/ncbitaxon" target="_blank">NCBI taxonomy</a> unifies the language and makes it easier for both humans and machines to interpret and work with the data. While an ontology has a hierarchical structure (e.g. *homo sapiens* is a *mammalia* which is a *eukaryota*), a controlled vocabulary is an unstructured set of terms, but fills the same purpose, to standardize the language used. A data dictionary is a user-defined way of describing what all the variable names and values in the data really mean.
+Ontologies, controlled vocabularies and data dictionaries are used to standardise the language used to describe the metadata. Think of the many ways to write that the organism is human (human, Human, homo sapiens, H. sapiens, Homo Sapiens, man, etc), using an ontology such as <a href="https://www.ebi.ac.uk/ols/ontologies/ncbitaxon" target="_blank">NCBI taxonomy</a> unifies the language and makes it easier for both humans and machines to interpret and work with the data. While an ontology has a hierarchical structure (e.g. *homo sapiens* is a *mammalia* which is a *eukaryota*), a controlled vocabulary is an unstructured set of terms, but fills the same purpose, to standardize the language used. A data dictionary is a user-defined way of describing what all the variable names and values in the data really mean.
 
 <a class="link-teal" href="https://help.osf.io/hc/en-us/articles/360019739054-How-to-Make-a-Data-Dictionary" target="_blank"><b>Learn more about Data Dictionaries <i class="bi bi-box-arrow-up-right"></i></b></a>
 
@@ -44,11 +44,17 @@ Please find links below to our **Data type guide** for a selection of the metada
 
 <a class="btn btn-round btn-teal" href="/data-type-guide/?area=cellular-and-molecular-imaging&info=metadata"><b>Cellular and Molecular Imaging data <i class="bi bi-arrow-right-square"></i></b></a><br>
 
-<a class="btn btn-round btn-teal" href="/data-type-guide/?area=structural-biology&info=metadata"><b>Structural Biology data <i class="bi bi-arrow-right-square"></i></b></a><br>
+<a class="btn btn-round btn-teal" href="/data-type-guide/?area=structural-biology&info=metadata"><b>Structural Biology data <i class="bi bi-arrow-right-square"></i></b></a><br><br>
 
 Note that RDMkit provides a domain page with information about standard (meta)data formats for <a href="https://rdmkit.elixir-europe.org/bioimaging_data" target="_blank">Bioimagning data</a>. 
 
 &nbsp;
+
+## SciLifeLab affiliation guidelines
+
+Researchers affiliated with SciLifeLab are expected to affiliate correctly with SciLifeLab in all relevant contexts and in alignment with the affiliation regulations of their respective host university. Correct affiliation with SciLifeLab is essential for visibility, reporting, evaluation, and funding. 
+
+<a class="link-teal" href="https://www.scilifelab.se/community-pages/resources/#h-affiliation-guidelines"><b>Go to the SciLifeLab affiliation guidelines <i class="bi bi-box-arrow-up-right"></i></b></a><br><br>
 
 ## Resources
 Please find below resources concerning metadata in form of training, guidance and/or tools.

@@ -1,17 +1,17 @@
 ---
-title: Data Management Plan
+title: Data management plan
 category: Other
-tags: ["DSW", "data stewardship wizard","dmponline","DMP", "examples"]
+tags: ["DSW", "data stewardship wizard", "dmponline", "DMP", "DMP examples", "DMP templates"]
 toc: True
 ---
 
-# Data Management Plan
+# Data management plan
 
 There are a lot of terms regarding data management and a lot of best practices to collect and implement, but how do we gather all the decisions made and how do we know that we have covered it all, that our data will be well managed throughout its life cycle? The answer is to write a data management plan (DMP).
 
 A DMP is a document addressing requirements and practices for managing the project’s data, code and documentation, throughout the data life cycle, i.e from the initial planning until the project ends and beyond.
 
-It outlines the data management strategies in a project. Making plans for how you will collect, document, organize, and preserve your data are all part of the data management strategy.
+It outlines the data management strategies in a project. Making plans for how you will collect, document, organise, and preserve your data are all part of the data management strategy.
 
 &nbsp;
 <img class="img-fluid" src="/img/illustrations/now-what.jpg" alt="Now what - DMP">
@@ -26,14 +26,14 @@ There are several reasons why writing a data management plan is a very good idea
 * By planning how the data will be managed, there’s greater chance that the research data will be **well-managed** (no guarantee, since you still need to have good strategies and actually implement them for this to happen). Of course there are many benefits with well-managed data but the main ones are:
   * **reproducibility**, so that the results can be verified
   * **reusability**, so that this data can be used for answering other scientific questions, thus reducing redundancy
-* A DMP is the first step towards being **FAIR** in your project.
+* A DMP is the first step towards being **FAIR** (Findable, Accessible, Interoperable and Reusable) in your project.
 
 <a class="link-teal" href="/topics/fair-principles"><b>Learn more about the FAIR principles <i class="bi bi-arrow-right-square"></i></b></a>
 <br><br>
 
 If the reasons above don’t persuade you, the last argument is that it is more and more a **requirement** by funders and other stakeholders:
 * For **transparency** and **openness**: publicly funded research data must be discoverable, accessible, and reusable to the public
-* **Return on investment**: well planned data maximizes the research potential of the data and provides greater returns on public investments and research.
+* **Return on investment**: well planned data maximises the research potential of the data and provides greater returns on public investments and research.
 
 
 ## When to write a DMP?
@@ -43,11 +43,11 @@ A DMP is a **living document**, the initial version is written the same time as 
 
 2. **Project start:** The DMP is completed with more details e.g. about documentation, data quality measures, file and folder strategies, etc.
 
-3. **Project end:** The DMP is updated a final time with e.g. links to published data and details about archiving (what data and where), so that this document enables future re-use of the project (by yourself or others).
+3. **Project end:** The DMP is updated a final time with e.g. links to published data and details about archiving (what data and where), so that this document enables future reuse of the project (by yourself or others).
 
 ## The main parts of a DMP
 
-The DMP typically starts with an administrative overview concerning the project(s), including information such as start and end date, funder(s) and [research principal](/topics/gdpr-ethical-review-glossary/#research-principal). After that a DMP typically is divided into six sections:
+The DMP typically starts with an administrative overview concerning the project(s), including information such as start and end date, funder(s) and [research principal](/topics/ethical-review-glossary/#research-principal). After that a DMP typically is divided into six sections:
 
 1. **Description of data**
     * What types of data will be created and/or collected, in terms of data format and amount/volume of data?
@@ -56,7 +56,7 @@ The DMP typically starts with an administrative overview concerning the project(
 3. **Storage and backup**
     * How is data security, storage and backup of data and metadata safeguarded during the research process?
 4. **Legal and ethical aspects**
-    * How is data handling according to legal requirements safeguarded, e.g. in terms of handling of [personal data](https://data-guidelines.scilifelab.se/topics/gdpr-ethical-review-glossary/#personal-data), confidentiality and intellectual property rights?
+    * How is data handling according to legal requirements safeguarded, e.g. in terms of handling of [personal data](/topics/gdpr-glossary/#personal-data), confidentiality and intellectual property rights?
 5. **Accessibility and long-term storage**
     * How, when and where will research data or information about data (i.e. metadata) be made accessible? E.g. via deposition to international public repositories.
     * In what way is long-term storage safeguarded, and by whom? 

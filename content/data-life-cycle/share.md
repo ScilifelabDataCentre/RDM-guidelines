@@ -1,23 +1,23 @@
 ---
 title: Sharing phase
 phase: Share
-tags: ["repository", "domain-specific repositories", "discipline-specific repositories","general-purpose repositories", "restricted access", "institutional repositories", "genomics data","imaging data", "metabolomics data", "proteomics data"]
+tags: ["repository", "domain-specific repositories", "discipline-specific repositories", "general-purpose repositories", "restricted access", "institutional repositories", "cellular and molecular imaging data", "genomics data", "metabolomics and exposomics data", "proteomics data", "spatial omics data", "structural biology data"]
 toc: True
 ---
 
 # Sharing
-In the era of FAIR (Findable, Accessible, Interoperable and Reusable) and Open science, datasets should be made available to the public. Whenever possible, discipline-specific repositories (with or without controlled access) should be used in order to increase the FAIRness of your research outputs. If no such repository is available, there are general-purpose repositories.
+In the era of FAIR (Findable, Accessible, Interoperable and Reusable) and Open Science, datasets should be made available to the public. Whenever possible, discipline-specific repositories (with or without controlled access) should be used in order to increase the FAIRness of your research outputs. If no such repository is available, there are general-purpose repositories.
 
 <a class="link-teal" href="/topics/fair-principles"><b>Learn more about the FAIR principles <i class="bi bi-arrow-right-square"></i></b></a>
 <br><br>
-<a class="link-teal" href="https://openscience.se/en" target="_blank"><b>Learn more about Open science <i class="bi bi-box-arrow-up-right"></i></b></a>
+<a class="link-teal" href="/topics/open-science" target="_blank"><b>Learn more about Open Science <i class="bi bi-arrow-right-square"></i></b></a>
 <br><br>
 
 ## Finding a suitable repository type
 
 <br>
 
-  <img class="img-fluid" src="/img/illustrations/repository_overview_v6.png" alt="Repository overview">
+  <img class="img-fluid" src="/img/illustrations/repository_overview_v7.png" alt="Repository overview">
 
 &nbsp;&nbsp;
 
@@ -27,7 +27,7 @@ There may be cases where openly sharing data is not feasible due to ethical or c
 
 <a class="link-teal" href="/topics/sharing-human-data"><b>See more guidelines on sharing human data <i class="bi bi-arrow-right-square"></i></b></a>
 
-**Is there a discipline specific repository for your dataset?**
+**Is there a discipline-specific repository for your dataset?**
 
 Research data differs greatly across disciplines. Discipline-specific repositories offer specialist domain knowledge and curation expertise for particular data types. Using a discipline-specific repository makes your data visible to others in your community.
 
@@ -67,7 +67,7 @@ Guidance on where to publish COVID-19 and Pandemic Preparedness research data, c
 
 <a class="btn btn-round btn-grape" href="/data-type-guide/?area=structural-biology&info=repository">Structural Biology<i class="bi bi-arrow-right-square"></i>
 </a>
-<br>
+<br><br>
 
 Note that RDMkit provides domain pages with information about data publication and sharing for both <a href="https://rdmkit.elixir-europe.org/bioimaging_data" target="_blank">Bioimagning data</a> and <a href="https://rdmkit.elixir-europe.org/proteomics" target="_blank">Proteomics data</a> respectively. 
 
@@ -114,13 +114,13 @@ For datasets that do not fit into discipline-specific repositories, it is recomm
 
 <div class="mb-3">
   <button class="btn btn-round btn-expandable" data-bs-toggle="collapse" href="#collapseExample9" role="button" aria-expanded="false" aria-controls="collapseExample9">
-    KTH Royal Institute of Technology Zenodo community<i class="bi bi-chevron-double-down"></i>
+    KTH Zenodo community<i class="bi bi-chevron-double-down"></i>
   </button>
 
   <div class="collapse" id="collapseExample9">
     <div class="card card-body">
       <span>
-        The KTH Royal Institute of Technology Zenodo community is the official community for all researcher's at KTH Royal Institute of Technology who wants to deposit open research output via Zenodo, get support on the description and findability of data by the research data team  and obtain a DOI for that public research output.
+        The KTH Zenodo community is the official community for all researcher's at KTH Royal Institute of Technology who wants to deposit open research output via Zenodo, get support on the description and findability of data by the research data team  and obtain a DOI for that public research output.
       </span>
       <br>
       <a class="link-teal" href="https://zenodo.org/communities/kth/records?q=&l=list&p=1&s=10&sort=newest" target="_blank">
@@ -244,17 +244,22 @@ A general-purpose data repository is an appropriate choice only if the data does
 
 ## How can SciLifeLab help you sharing data?
 
-If you are a researcher at a Swedish academic institution operating in the life sciences, you can get help from SciLifeLab Data Management support team. This support team can help you describe and deposit your data. Here are a few examples of the support that is offered:
+If you are a researcher at a Swedish academic institution operating in the life sciences, you can get support from the SciLifeLab Data Management team. This support team can help you describe and deposit your data. Here are a few examples of the support that is offered:
 
 * Plan data submission
 * Identify suitable repositories
 * Assist during the submission process when publishing data and code
 * Assist in the creation of metadata records in SciLifeLab Data Repository
 * Advice on what needs to be done when working with sensitive human data
-* Advice on describing data with proper metadata
+* Advice on describing data with proper [metadata](/topics/metadata/)
 
 If you need any help connected to data submission, please contact us by emailing [data-management@scilifelab.se](mailto:data-management@scilifelab.se).  
 
+## SciLifeLab affiliation guidelines
+
+Researchers affiliated with SciLifeLab are expected to affiliate correctly with SciLifeLab in all relevant contexts and in alignment with the affiliation regulations of their respective host university. Correct affiliation with SciLifeLab is essential for visibility, reporting, evaluation, and funding. 
+
+<a class="link-teal" href="https://www.scilifelab.se/community-pages/resources/#h-affiliation-guidelines"><b>Go to the SciLifeLab affiliation guidelines <i class="bi bi-box-arrow-up-right"></i></b></a><br><br>
 
 ## Resources
 Please find below resources concerning the research data life cycle phase share in form of training, guidance and/or tools.

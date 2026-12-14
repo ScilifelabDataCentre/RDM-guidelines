@@ -7,15 +7,15 @@ toc: True
 
 # Nagoya Protocol and ABS regulation
 
-As a life science researcher in Sweden, if your work involves the utilization of genetic resources or traditional knowledge from outside of Sweden, you may need to adhere to the **Nagoya Protocol** and the **EU Access and Benefit-Sharing (ABS) Regulation (EU) No 511/2014**. 
+As a life science researcher in Sweden, if your work involves the utilisation of genetic resources or traditional knowledge from outside of Sweden, you may need to adhere to the **Nagoya Protocol** and the **EU Access and Benefit-Sharing (ABS) Regulation (EU) No 511/2014**. 
 
 ## What is it?
-The Nagoya Protocol is a supplementary agreement to the UN Convention on Biological Diversity (CBD). Its core objective is **Access and Benefit-Sharing (ABS)**: ensuring that the benefits arising from the utilization of genetic resources and associated traditional knowledge are shared fairly and equitably with the providing country.
+The Nagoya Protocol is a supplementary agreement to the UN Convention on Biological Diversity (CBD). Its core objective is **Access and Benefit-Sharing (ABS)**: ensuring that the benefits arising from the utilisation of genetic resources and associated traditional knowledge are shared fairly and equitably with the providing country.
 
 * **Genetic Resources:** Any material of plant, animal, microbial, or other origin containing functional units of heredity, or derivatives (e.g. RNA, proteins, viral materials, or specific biochemical compounds).
 * **Utilisation:** Conducting research and development on the genetic and/or biochemical composition of these resources, including through biotechnology. This applies to both basic and applied research.
 
-In Sweden, the EU ABS Regulation is fully legally binding. Failing to comply can lead to serious legal and academic consequences. The **Swedish Environmental Protection Agency (*Naturvårdsverket*)** is the supervisory authority responsible for checking compliance, issuing guidance, and monitoring researchers in Sweden.
+In Sweden, the EU ABS Regulation is fully legally binding. Failing to comply can lead to legal and academic consequences. The **Swedish Environmental Protection Agency (*Naturvårdsverket*)** is the supervisory authority responsible for checking compliance, issuing guidance, and monitoring researchers in Sweden.
 
 <a class="link-teal" href="https://www.naturvardsverket.se/en/guidance/species-protection/utilizing-genetic-resources/" target="_blank"><b>Learn more from Naturvårdsverket Guidance on Genetic Resources, Nagoya Protocol <i class="bi bi-box-arrow-up-right"></i></b></a>
 <br><br>
@@ -34,7 +34,7 @@ You are required to submit a due diligence declaration via DECLARE at two points
 
 From a data management perspective, compliance requires strict record-keeping:
 
-* You must preserve all documentation (permits, agreements, declaration receipts) for **20 years** after the period of utilization ends.
+* You must preserve all documentation (permits, agreements, declaration receipts) for **20 years** after the period of utilisation ends.
 * Ensure your data workflows track the exact origin, sample IDs, and associated permits.
 * When publishing, you may be required to reference the Internationally Recognized Certificate of Compliance (IRCC) number, or provide other supporting documentation demonstrating that the genetic resources were legally accessed.
 

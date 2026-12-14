@@ -15,7 +15,7 @@ The Nagoya Protocol is a supplementary agreement to the UN Convention on Biologi
 * **Genetic Resources:** Any material of plant, animal, microbial, or other origin containing functional units of heredity, or derivatives (e.g. RNA, proteins, viral materials, or specific biochemical compounds).
 * **Utilisation:** Conducting research and development on the genetic and/or biochemical composition of these resources, including through biotechnology. This applies to both basic and applied research.
 
-In Sweden, the EU ABS Regulation is fully legally binding. Failing to comply can lead to serious legal and academic consequences. The **Swedish Environmental Protection Agency (*Naturvårdsverket*)** is the supervisory authority responsible for checking compliance, issuing guidance, and monitoring researchers in Sweden.
+In Sweden, the EU ABS Regulation is fully legally binding. Failing to comply can lead to legal and academic consequences. The **Swedish Environmental Protection Agency (*Naturvårdsverket*)** is the supervisory authority responsible for checking compliance, issuing guidance, and monitoring researchers in Sweden.
 
 <a class="link-teal" href="https://www.naturvardsverket.se/en/guidance/species-protection/utilizing-genetic-resources/" target="_blank"><b>Learn more from Naturvårdsverket Guidance on Genetic Resources, Nagoya Protocol <i class="bi bi-box-arrow-up-right"></i></b></a>
 <br><br>

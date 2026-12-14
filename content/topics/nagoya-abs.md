@@ -15,7 +15,7 @@ The Nagoya Protocol is a supplementary agreement to the UN Convention on Biologi
 * **Genetic Resources:** Any material of plant, animal, microbial, or other origin containing functional units of heredity, or derivatives (e.g. RNA, proteins, viral materials, or specific biochemical compounds).
 * **Utilisation:** Conducting research and development on the genetic and/or biochemical composition of these resources, including through biotechnology. This applies to both basic and applied research.
 
-In Sweden, the EU ABS Regulation is fully legally binding. Failing to comply can lead to legal and academic consequences. The **Swedish Environmental Protection Agency (*Naturvårdsverket*)** is the supervisory authority responsible for checking compliance, issuing guidance, and monitoring researchers in Sweden.
+In Sweden, the EU ABS Regulation is fully legally binding. Failing to comply can lead to serious legal and academic consequences. The **Swedish Environmental Protection Agency (*Naturvårdsverket*)** is the supervisory authority responsible for checking compliance, issuing guidance, and monitoring researchers in Sweden.
 
 <a class="link-teal" href="https://www.naturvardsverket.se/en/guidance/species-protection/utilizing-genetic-resources/" target="_blank"><b>Learn more from Naturvårdsverket Guidance on Genetic Resources, Nagoya Protocol <i class="bi bi-box-arrow-up-right"></i></b></a>
 <br><br>
@@ -24,7 +24,7 @@ In Sweden, the EU ABS Regulation is fully legally binding. Failing to comply can
 
 Swedish researchers have a strict obligation to exercise ***due diligence***, meaning that you must investigate and ensure that you will aquire the genetic resource in accordance with the legislation of the provider country. Hence, if your research falls within the scope of the Nagoya Protocol, you must obtain the necessary permits from the provider country. The names and numbers of  permits may vary, but often a Prior Informed Consent (PIC), and Mutually Agreed Terms (MAT) are required. 
 
-You can find which countries are part of the Nagoya protocol, see what legislation applies, and connect with other researchers, at the Access and Benefit-Sharing clearing house ([ABSCH](https://absch.cbd.int/en/)).
+You can find which countries are part of the Nagoya protocol, see what legislation applies, and connect with other researchers, at the Access and Benefit-Sharing clearing house (<a href="https://absch.cbd.int/en/" target="_blank">ABSCH</a>).
 
 Reporting is done via EU's digital tool, DECLARE. Always contact your university's legal or research support office before acquiring material. Most likely they have both guidance as well as an account in the tool, as these typically are obtained at an organisational level.
 

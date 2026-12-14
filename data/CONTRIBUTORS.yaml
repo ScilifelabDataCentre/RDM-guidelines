@@ -67,7 +67,7 @@
 - name: Sonja Mathias
   git: somathias
   orcid: 0000-0003-3682-7715
-  affiliation: SciLifeLab Data Centre
+  affiliation: NBIS / ELIXIR-SE
 - name: Mahesh Binzer-Panchal
   git: mahesh-panchal
   orcid: 0000-0003-1675-0677
@@ -78,4 +78,8 @@
   affiliation: SciLifeLab Data Centre
 - name: Sebastian Bromander
   affiliation: Deputy General Counsel, SLU
+- name: Britt Andermann
+  git: bandermann
+  orcid: 0009-0008-9157-2536
+  affiliation: NBIS / ELIXIR-SE
 ---

@@ -1389,11 +1389,11 @@
             "provider":  ["Swedish Authority for Privacy Protection (IMY)"]
         },
         {
-            "title": "RDMkit on Compliance Monitoring",
-            "short_title": "RDMkit: Compliance Monitoring",
+            "title": "Compliance Monitoring",
+            "short_title": "Compliance Monitoring",
             "category": ["guidance"],
             "type": ["Web page"],
-            "search_tags": ["RDMkit","compliance","monitoring","RDMkit on Compliance Monitoring","Access and Benefit-Sharing", "Nagoya Protocol","Access and Benefit-Sharing"],
+            "search_tags": ["RDMkit","compliance","monitoring","Compliance Monitoring","Access and Benefit-Sharing", "Nagoya Protocol","Access and Benefit-Sharing"],
             "phase": [],
             "topic": ["Nagoya Protocol and ABS regulation"],
             "level": ["Basic"],

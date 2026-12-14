@@ -90,7 +90,7 @@ Indigenous Peoples’ rights and interests in their data must be recognized, and
       <div class="card-body">
       <span>
         <b>Explanation:</b> Traditional boundaries and inherent rights regarding indigenous knowledge, cultural expressions, and biological samples must be formally acknowledged by researchers and tracking systems alike.<br><br>
-        <b>Action:</b> Formally establish institutional principles or research agreements that acknowledge the community's sovereign rights over their data. Where possible, utilize existing legal or community frameworks (such as Material Transfer Agreements and data use agreements, or prior informed consent and mutually agreed terms under the <a href="/topics/nagoya-protocol-and-abs-regulation" target="_blank">Nagoya Protocol</a>) to codify these rights early. 
+        <b>Action:</b> Formally establish institutional principles or research agreements that acknowledge the community's sovereign rights over their data. Where possible, utilize existing legal or community frameworks (such as Material Transfer Agreements and data use agreements, or prior informed consent and mutually agreed terms under the <a href="/topics/nagoya-abs" target="_blank">Nagoya Protocol</a>) to codify these rights early. 
       </span>
       </div>
     </div>  

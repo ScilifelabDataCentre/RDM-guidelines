@@ -28,7 +28,7 @@ Data ecosystems should be designed and function in ways that enable Indigenous P
       <div class="card-body">
       <span>
         <b>Explanation:</b> Life science frameworks and innovations should actively value and integrate local community priorities, ensuring that data generation drives inclusive progress rather than purely academic advancement.<br><br>
-        <b>Action:</b> Prior to launching your study, meet with community authorities or patient advocacy groups to discuss how your biological or genetic research questions and data can serve the health, conservation, or environmental goals <i>they</i> have prioritized.
+        <b>Action:</b> Prior to launching your study, meet with community authorities or patient advocacy groups to discuss how your biological or genetic research questions and data can serve the health, conservation, or environmental goals <i>they</i> have prioritised.
       </span>
       </div>
     </div>  
@@ -66,7 +66,7 @@ Data ecosystems should be designed and function in ways that enable Indigenous P
       <div class="card-body">
       <span>
         <b>Explanation:</b> The benefits resulting from the use of data—such as medical discoveries, commercial treatments, or conservation strategies—must be shared equitably with the communities from which the data or biological materials originated.<br><br>
-        <b>Action:</b> Agree early with the community on how benefits will be shared. Secure funding within your grant proposals to hire local community experts as formal co-investigators or research staff, and recognize contributions throughout the workflow, including them as co-authors on subsequent publications. 
+        <b>Action:</b> Agree early with the community on how benefits will be shared. Secure funding within your grant proposals to hire local community experts as formal co-investigators or research staff, and recognise contributions throughout the workflow, including them as co-authors on subsequent publications. 
       </span>
       </div>
     </div>  
@@ -76,21 +76,21 @@ Data ecosystems should be designed and function in ways that enable Indigenous P
 
 ## Authority to control
 
-Indigenous Peoples’ rights and interests in their data must be recognized, and their authority to determine how data are governed must be supported.
+Indigenous Peoples’ rights and interests in their data must be recognised, and their authority to determine how data are governed must be supported.
 
 <div class="mb-3">
   <button class="btn btn-round btn-expandable" data-bs-toggle="collapse" href="#collapseA1" role="button" aria-expanded="false" aria-controls="collapseA1">
-    A1: Recognizing rights and interests
+    A1: Recognising rights and interests
     <i class="bi bi-chevron-double-down"></i>
   </button>
 
   <div class="collapse" id="collapseA1">
     <div class="card">
-      <div class="card-header"><h3>A1: Authority to control - recognizing rights and interests</h3></div>
+      <div class="card-header"><h3>A1: Authority to control - recognising rights and interests</h3></div>
       <div class="card-body">
       <span>
         <b>Explanation:</b> Traditional boundaries and inherent rights regarding indigenous knowledge, cultural expressions, and biological samples must be formally acknowledged by researchers and tracking systems alike.<br><br>
-        <b>Action:</b> Formally establish institutional principles or research agreements that acknowledge the community's sovereign rights over their data. Where possible, utilize existing legal or community frameworks (such as Material Transfer Agreements and data use agreements, or prior informed consent and mutually agreed terms under the <a href="/topics/nagoya-abs" target="_blank">Nagoya Protocol</a>) to codify these rights early. 
+        <b>Action:</b> Formally establish institutional principles or research agreements that acknowledge the community's sovereign rights over their data. Where possible, utilise existing legal or community frameworks (such as Material Transfer Agreements and data use agreements, or prior informed consent and mutually agreed terms under the <a href="/topics/nagoya-abs" target="_blank">Nagoya Protocol</a>) to codify these rights early. 
       </span>
       </div>
     </div>  
@@ -109,7 +109,7 @@ Indigenous Peoples’ rights and interests in their data must be recognized, and
       <div class="card-body">
       <span>
         <b>Explanation:</b> Communities require access to high-quality, disaggregated data concerning their peoples and lands so that they may effectively govern their own populations and resources.<br><br>
-        <b>Action:</b> Make sure the community can access the data collected with them or on their lands, in a usable format. When working with massive geospatial, environmental, or global epidemiological datasets, ensure data points are categorized and disaggregated in ways that allow local authorities to easily pull out and utilize relevant metrics specific to their community.
+        <b>Action:</b> Make sure the community can access the data collected with them or on their lands, in a usable format. When working with massive geospatial, environmental, or global epidemiological datasets, ensure data points are categorised and disaggregated in ways that allow local authorities to easily pull out and utilise relevant metrics specific to their community.
       </span>
       </div>
     </div>  
@@ -152,7 +152,7 @@ Those working with Indigenous data have a responsibility to share how those data
       <div class="card-body">
       <span>
         <b>Explanation:</b> Scientific data stewardship requires a foundation of long-term trust, transparency, and reciprocal, non-extractive relationships with the people to whom the data relate.<br><br>
-        <b>Action:</b> Agree at the start of the project how the community will be kept informed and review results before publication. Work collectively to identify and handle sensitive data points—such as vulnerable localized species, culturally important sites, or private community health trends—to address potential privacy and reputational risks before public dissemination.
+        <b>Action:</b> Agree at the start of the project how the community will be kept informed and review results before publication. Work collectively to identify and handle sensitive data points—such as vulnerable localised species, culturally important sites, or private community health trends—to address potential privacy and reputational risks before public dissemination.
       </span>
       </div>
     </div>  
@@ -170,7 +170,7 @@ Those working with Indigenous data have a responsibility to share how those data
       <div class="card-header"><h3>R2: Responsibility for expanding capability and capacity</h3></div>
       <div class="card-body">
       <span>
-        <b>Explanation:</b> Researchers should actively foster local scientific and digital infrastructure, creating opportunities for communities to manage and analyze their own data collections.<br><br>
+        <b>Explanation:</b> Researchers should actively foster local scientific and digital infrastructure, creating opportunities for communities to manage and analyse their own data collections.<br><br>
         <b>Action:</b> Incorporate capacity-building initiatives into your project plan and budget. Dedicate lab resources, workshops, or training stipends to help community members build skills in digital infrastructure, sample collection, or data stewardship.
       </span>
       </div>
@@ -204,17 +204,17 @@ Indigenous Peoples’ rights and well-being must be the primary consideration ac
 
 <div class="mb-3">
   <button class="btn btn-round btn-expandable" data-bs-toggle="collapse" href="#collapseE1" role="button" aria-expanded="false" aria-controls="collapseE1">
-    E1: For minimizing harm and maximizing benefit
+    E1: For minimising harm and maximising benefit
     <i class="bi bi-chevron-double-down"></i>
   </button>
 
   <div class="collapse" id="collapseE1">
     <div class="card">
-      <div class="card-header"><h3>E1: Ethics for minimizing harm and maximizing benefit</h3></div>
+      <div class="card-header"><h3>E1: Ethics for minimising harm and maximising benefit</h3></div>
       <div class="card-body">
       <span>
-        <b>Explanation:</b> Research ethics must extend beyond basic institutional guidelines to actively predict, minimize, and remedy group-level harms while maximizing tangible benefits through local lenses.<br><br>
-        <b>Action:</b> Conduct rigorous "group harm" assessments with a designated Community Advisory Board (CAB) to evaluate whether publicizing specific genetic variants or local ecological data could lead to external discrimination, health insurance biases, or localized poaching risks. Generalize or restrict sensitive data where needed. 
+        <b>Explanation:</b> Research ethics must extend beyond basic institutional guidelines to actively predict, minimise, and remedy group-level harms while maximising tangible benefits through local lenses.<br><br>
+        <b>Action:</b> Conduct rigorous "group harm" assessments with a designated Community Advisory Board (CAB) to evaluate whether publicising specific genetic variants or local ecological data could lead to external discrimination, health insurance biases, or localised poaching risks. Generalise or restrict sensitive data where needed. 
       </span>
       </div>
     </div>  
@@ -233,7 +233,7 @@ Indigenous Peoples’ rights and well-being must be the primary consideration ac
       <div class="card-body">
       <span>
         <b>Explanation:</b> Data governance practices should actively work to remedy historical power imbalances, addressing ethical issues regarding equity, social justice, and systemic resource exploitation.<br><br>
-        <b>Action:</b> Maintain absolute transparency regarding any potential financial gains, patent applications, or commercialized products arising from your life science research, and agree on clear, legally binding benefit-sharing arrangements from the outset.
+        <b>Action:</b> Maintain absolute transparency regarding any potential financial gains, patent applications, or commercialised products arising from your life science research, and agree on clear, legally binding benefit-sharing arrangements from the outset.
       </span>
       </div>
     </div>  

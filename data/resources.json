@@ -138,7 +138,7 @@
             "description": "Introductory guide that provides a comprehensive overview of open science principles, benefits, tools, and best practices. Covering topics such as FAIR data, persistent identifiers, data sharing, research software, policy frameworks, and reproducibility, this resource is designed to support researchers, institutions, and stakeholders, primarily looking at the SciLifeLab community, in adopting open and collaborative research practices.",
             "provider":  ["SciLifeLab"],
             "licence": "CC BY 4.0"
-        },        
+        },              
         {
             "title": "Human data",
             "short_title": "Human data",
@@ -1453,6 +1453,54 @@
             "url": "https://www.cbd.int/abs/",
             "description": "The Convention on Biological Diversity (CBD) is an international treaty that aims to conserve biological diversity, promote sustainable use of its components, and ensure fair and equitable sharing of benefits arising from genetic resources. The Access and Benefit-Sharing (ABS) framework under the CBD provides guidelines for accessing genetic resources and sharing the benefits derived from their use.",
             "provider":  ["CBD"]
-        }   
+        },
+        {
+            "title": "CARE Principles for Indigenous Data Governance",
+            "short_title": "CARE",
+            "category": ["guidance"],
+            "type": ["Web page"],
+            "search_tags": ["CARE Principles for Indigenous Data Governance","GIDA","CARE principles","Indigenous Data Governance"],
+            "phase": [],
+            "topic": ["CARE principles"],
+            "url": "https://www.gida-global.org/careprinciples",
+            "description": "The CARE Principles for Indigenous Data Governance are a set of guidelines developed by the Global Indigenous Data Alliance (GIDA) to ensure that Indigenous data is governed in a way that respects the rights and interests of Indigenous peoples.",
+            "provider":  ["GIDA"]
+        },
+        {
+            "title": "Jennings et al.: Applying the 'CARE Principles for Indigenous Data Governance' to ecology and biodiversity research",
+            "short_title": "Jennings et al.: CARE",
+            "category": ["guidance"],
+            "type": ["Web page"],
+            "search_tags": ["Jennings et al.: Applying the 'CARE Principles for Indigenous Data Governance' to ecology and biodiversity research","CARE principles","Indigenous Data Governance"],
+            "phase": [],
+            "topic": ["CARE principles"],
+            "url": "https://doi.org/10.1038/s41559-023-02161-2",
+            "description": "This paper by Jennings et al. discusses the application of the CARE Principles for Indigenous Data Governance in the context of ecology and biodiversity research. Nat Ecol Evol 7, 1547-1551 (2023).",
+            "provider":  ["Nature Ecology & Evolution"]
+        },
+        {
+            "title": "Local Contexts",
+            "short_title": "Local Contexts",
+            "category": ["tool"],
+            "type": ["Tool"],
+            "search_tags": ["Local Contexts","CARE principles","Indigenous Data Governance"],
+            "phase": [],
+            "topic": ["CARE principles"],
+            "url": "https://localcontexts.org/",
+            "description": "Local Contexts is a platform that provides guidance and tools for the ethical use of Indigenous data, emphasizing the CARE Principles for Indigenous Data Governance.",
+            "provider":  ["Local Contexts"]
+        },
+        {
+            "title": "CARE - Indigenous rights and open data",
+            "short_title": "CARE",
+            "category": ["guidance"],
+            "type": ["Web page"],
+            "search_tags": ["CARE - Indigenous rights and open data","CARE principles","Indigenous Data Governance"],
+            "phase": [],
+            "topic": ["CARE principles"],
+            "url": "https://www.umu.se/en/feature/care-indigenous-rights-and-open-data/",
+            "description": "This web page by Umeå University discusses the CARE Principles in the context of Indigenous rights and open data with a Swedish perspective.",
+            "provider":  ["Umeå University"]
+        }
     ]
 }

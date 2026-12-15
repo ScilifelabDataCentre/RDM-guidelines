@@ -7,14 +7,14 @@ toc: True
 
 # CARE principles
 
-The CARE principles for Indigenous Data Governance are complementary to the [FAIR principles](/topics/fair-principles). While FAIR (Findable, Accessible, Interoperable, Reusable) focuses on data attributes to enhance machine-readability and data reuse, CARE (Collective benefit, Authority to control, Responsibility, Ethics) addresses the human behaviors, governance structures, and ethical responsibilities that ensure data justice for Indigenous Peoples and local communities. 
+The CARE principles for Indigenous Data Governance are complementary to the [FAIR principles](/topics/fair-principles). While FAIR (Findable, Accessible, Interoperable, Reusable) focuses on data attributes to enhance machine-readability and data reuse, CARE (Collective benefit, Authority to control, Responsibility, Ethics) addresses the human behaviors, governance structures, and ethical responsibilities that ensure data justice for indigenous peoples and local communities. 
 
-**What counts as Indigenous data?** Data about Indigenous Peoples, and data from their lands, waters, and resources. This includes species occurrences, eDNA, biological samples, and genomic data collected on Indigenous territories, not only data about people.
+**What counts as indigenous data?** Data about indigenous peoples, and data from their lands, waters, and resources counts as indigenous data. This includes species occurrences, eDNA, biological samples, and genomic data collected on indigenous territories, not only data about people.
 
 Below, each of the principles and their sub-principles are explained, adapted for life science researchers.
 
 ## Collective benefit
-Data ecosystems should be designed and function in ways that enable Indigenous Peoples and local communities to derive benefit from the data.
+Data ecosystems should be designed and function in ways that enable indigenous peoples and local communities to derive benefit from the data.
 
 <div class="mb-3">
   <button class="btn btn-round btn-expandable" data-bs-toggle="collapse" href="#collapseC1" role="button" aria-expanded="false" aria-controls="collapseC1">
@@ -46,7 +46,7 @@ Data ecosystems should be designed and function in ways that enable Indigenous P
       <div class="card-header"><h3>C2: Collective benefit for improved governance and citizen engagement</h3></div>
       <div class="card-body">
       <span>
-        <b>Explanation:</b> Data collection and analysis must empower Indigenous Peoples and communities to engage more effectively in decision-making and data-driven governance regarding their own lands, resources and health systems.	<br><br>
+        <b>Explanation:</b> Data collection and analysis must empower indigenous peoples and communities to engage more effectively in decision-making and data-driven governance regarding their own lands, resources and health systems.	<br><br>
         <b>Action:</b> Deliver easily interpretable, high-level summaries of your data and genomic/environmental findings directly to the community’s governance bodies before publishing openly, ensuring they can use the findings for internal resource planning or policy development. 
       </span>
       </div>
@@ -76,7 +76,7 @@ Data ecosystems should be designed and function in ways that enable Indigenous P
 
 ## Authority to control
 
-Indigenous Peoples’ rights and interests in their data must be recognised, and their authority to determine how data are governed must be supported.
+Indigenous peoples’ rights and interests in their data must be recognised, and their authority to determine how data are governed must be supported.
 
 <div class="mb-3">
   <button class="btn btn-round btn-expandable" data-bs-toggle="collapse" href="#collapseA1" role="button" aria-expanded="false" aria-controls="collapseA1">
@@ -127,7 +127,7 @@ Indigenous Peoples’ rights and interests in their data must be recognised, and
       <div class="card-header"><h3>A3: Authority to control - governance of data</h3></div>
       <div class="card-body">
       <span>
-        <b>Explanation:</b> Indigenous Peoples must have the ultimate authority to guide and steward how external parties interact with, store, and share data about their communities.<br><br>
+        <b>Explanation:</b> Indigenous peoples must have the ultimate authority to guide and steward how external parties interact with, store, and share data about their communities.<br><br>
         <b>Action:</b> Do not rely on a standard "one-time" consent process. Implement continuous or dynamic consent mechanisms, ensuring communities retain the right to review secondary uses of their biomedical or ecological data, or to completely withdraw/re-consent as studies evolve. Choose a repository and access level that respects these conditions. Data released openly (e.g. in <a href="https://www.ebi.ac.uk/ena/browser/home" target="_blank">European Nucleotide Archive</a> (ENA) or <a href="https://www.gbif.org/" target="_blank">Global Biodiversity Information Facility</a> (GBIF)) are copied widely and cannot be fully withdrawn, so decide before submission.
       </span>
       </div>
@@ -138,7 +138,7 @@ Indigenous Peoples’ rights and interests in their data must be recognised, and
 
 ## Responsibility
 
-Those working with Indigenous data have a responsibility to share how those data are used to foster trust, build capacity, and respect the languages and worldviews of the data-linked communities.
+Those working with indigenous data have a responsibility to share how those data are used to foster trust, build capacity, and respect the languages and worldviews of the data-linked communities.
 
 <div class="mb-3">
   <button class="btn btn-round btn-expandable" data-bs-toggle="collapse" href="#collapseR1" role="button" aria-expanded="false" aria-controls="collapseR1">
@@ -180,17 +180,17 @@ Those working with Indigenous data have a responsibility to share how those data
 
 <div class="mb-3">
   <button class="btn btn-round btn-expandable" data-bs-toggle="collapse" href="#collapseR3" role="button" aria-expanded="false" aria-controls="collapseR3">
-    R3: For Indigenous languages and worldviews
+    R3: For indigenous languages and worldviews
     <i class="bi bi-chevron-double-down"></i>
   </button>
 
   <div class="collapse" id="collapseR3">
     <div class="card">
-      <div class="card-header"><h3>R3: Responsibility for Indigenous languages and worldviews</h3></div>
+      <div class="card-header"><h3>R3: Responsibility for indigenous languages and worldviews</h3></div>
       <div class="card-body">
       <span>
         <b>Explanation:</b> Repositories and datasets must respect and accurately reflect the diverse languages, cultural contexts, and distinct worldviews of the communities from which they were sourced.<br><br>
-        <b>Action:</b> Register your project on the <a href="https://localcontexts.org/" target="_blank">Local Contexts</a> Hub and add the relevant <b>Notice</b> (e.g. the BioCultural (BC) or Traditional Knowledge (TK) Notice) to the metadata of your open-access repository submissions (e.g. <a href="https://www.ebi.ac.uk/ena/browser/home" target="_blank">European Nucleotide Archive</a> (ENA)) to clearly mark cultural origins and context. Where agreed, also record Indigenous names alongside scientific ones, such as Sámi place names or species names.
+        <b>Action:</b> Register your project on the <a href="https://localcontexts.org/" target="_blank">Local Contexts</a> Hub and add the relevant <b>Notice</b> (e.g. the BioCultural (BC) or Traditional Knowledge (TK) Notice) to the metadata of your open-access repository submissions (e.g. <a href="https://www.ebi.ac.uk/ena/browser/home" target="_blank">European Nucleotide Archive</a> (ENA)) to clearly mark cultural origins and context. Where agreed, also record indigenous names alongside scientific ones, such as Sámi place names or species names.
       </span>
       </div>
     </div>  
@@ -200,7 +200,7 @@ Those working with Indigenous data have a responsibility to share how those data
 
 ## Ethics
 
-Indigenous Peoples’ rights and well-being must be the primary consideration across all stages of the data life cycle and across future data reuse scenarios.
+Indigenous peoples’ rights and well-being must be the primary consideration across all stages of the data life cycle and across future data reuse scenarios.
 
 <div class="mb-3">
   <button class="btn btn-round btn-expandable" data-bs-toggle="collapse" href="#collapseE1" role="button" aria-expanded="false" aria-controls="collapseE1">
